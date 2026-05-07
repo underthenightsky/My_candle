@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/pds_example_power_stage.dir/cpp/pds_example_power_stage.cpp.o -o pds_example_power_stage  -lpthread ../candlelib/libcandle.a -static-libstdc++ -static-libgcc -lpthread ../commons/liblogger.a /usr/lib/x86_64-linux-gnu/libusb-1.0.so

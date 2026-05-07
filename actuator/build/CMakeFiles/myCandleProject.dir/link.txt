@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/myCandleProject.dir/main.cpp.o CMakeFiles/myCandleProject.dir/src/library.cpp.o -o myCandleProject  CANdle-SDK_build/candlelib/libcandle.a CANdle-SDK_build/commons/liblogger.a -lpthread /usr/lib/x86_64-linux-gnu/libusb-1.0.so

@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/ut_example.dir/ut_example.cpp.o "CMakeFiles/ut_example.dir/home/joseph/CLionProjects/my_candle/CANdle-SDK/commons/unit_test_runner/unit_test_runner.cpp.o" -o ../../../../ut_runners/test_ut_example  ../../../../lib/libgmock.a ../../../../lib/libgtest.a

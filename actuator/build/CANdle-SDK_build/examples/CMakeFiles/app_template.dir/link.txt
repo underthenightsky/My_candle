@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/app_template.dir/cpp/app_template.cpp.o -o app_template  -lpthread ../candlelib/libcandle.a -static-libstdc++ -static-libgcc -lpthread ../commons/liblogger.a /usr/lib/x86_64-linux-gnu/libusb-1.0.so
