@@ -1,0 +1,1 @@
+/usr/bin/g++ -g CMakeFiles/md_register_access.dir/cpp/md_register_access.cpp.o -o md_register_access  -lpthread ../candlelib/libcandle.a -static-libstdc++ -static-libgcc -lpthread ../commons/liblogger.a /usr/lib/x86_64-linux-gnu/libusb-1.0.so

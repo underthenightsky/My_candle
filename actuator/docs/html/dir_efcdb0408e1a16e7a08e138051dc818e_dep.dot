@@ -1,0 +1,12 @@
+digraph "/home/joseph/CLionProjects/my_candle/actuator/build/candle_sdk/build/commons/googletest/googletest/CMakeFiles/gtest.dir/src"
+{
+ // LATEX_PDF_SIZE
+  bgcolor="transparent";
+  edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
+  node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
+  compound=true
+  subgraph clusterdir_614d5a3f1012cd3b6482d931e000279e {
+    graph [ bgcolor="#edf0f7", pencolor="grey50", label="gtest.dir", fontname=Helvetica,fontsize=10 style="filled,dashed", URL="dir_614d5a3f1012cd3b6482d931e000279e.html",tooltip=""]
+  dir_efcdb0408e1a16e7a08e138051dc818e [label="src", fillcolor="#edf0f7", color="grey25", style="filled,bold", URL="dir_efcdb0408e1a16e7a08e138051dc818e.html",tooltip=""];
+  }
+}

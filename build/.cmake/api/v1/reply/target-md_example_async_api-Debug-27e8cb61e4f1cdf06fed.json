@@ -1,0 +1,295 @@
+{
+	"artifacts" : 
+	[
+		{
+			"path" : "candle_sdk/build/examples/md_example_async_api"
+		}
+	],
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_executable",
+			"target_link_libraries",
+			"add_compile_options",
+			"add_compile_definitions",
+			"target_include_directories"
+		],
+		"files" : 
+		[
+			"/home/joseph/CLionProjects/my_candle/CANdle-SDK/examples/CMakeLists.txt",
+			"/home/joseph/CLionProjects/my_candle/CANdle-SDK/candlelib/CMakeLists.txt",
+			"/home/joseph/CLionProjects/my_candle/CANdle-SDK/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 8,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 11,
+				"parent" : 0
+			},
+			{
+				"file" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 76,
+				"parent" : 3
+			},
+			{
+				"file" : 2
+			},
+			{
+				"command" : 2,
+				"file" : 2,
+				"line" : 43,
+				"parent" : 5
+			},
+			{
+				"command" : 2,
+				"file" : 2,
+				"line" : 47,
+				"parent" : 5
+			},
+			{
+				"command" : 3,
+				"file" : 2,
+				"line" : 12,
+				"parent" : 5
+			},
+			{
+				"command" : 3,
+				"file" : 2,
+				"line" : 48,
+				"parent" : 5
+			},
+			{
+				"command" : 4,
+				"file" : 0,
+				"line" : 9,
+				"parent" : 0
+			},
+			{
+				"command" : 4,
+				"file" : 0,
+				"line" : 10,
+				"parent" : 0
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-g -std=c++20"
+				},
+				{
+					"backtrace" : 6,
+					"fragment" : "-Wfatal-errors"
+				},
+				{
+					"backtrace" : 6,
+					"fragment" : "-Wall"
+				},
+				{
+					"backtrace" : 6,
+					"fragment" : "-Wextra"
+				},
+				{
+					"backtrace" : 6,
+					"fragment" : "-Wpedantic"
+				},
+				{
+					"backtrace" : 6,
+					"fragment" : "-Wno-unused-parameter"
+				},
+				{
+					"backtrace" : 6,
+					"fragment" : "-Wno-missing-field-initializers"
+				},
+				{
+					"backtrace" : 7,
+					"fragment" : "-Werror"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 8,
+					"define" : "CANDLESDK_VERSION=\"1.3.4\""
+				},
+				{
+					"backtrace" : 9,
+					"define" : "WIN32_MEAN_AND_LEAN"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 10,
+					"path" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/examples/../candlelib/include"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/examples/../commons/logger"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/candlelib/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/candlelib/src/MD"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/candlelib/src/pds"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/candlelib/src/can_bootloader"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/candlelib/src/communication_device"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/candlelib/src/communication_interface"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/candlelib/../commons/logger"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/usr/include/libusb-1.0"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/commons/shared_data/."
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/commons/logger"
+				}
+			],
+			"language" : "CXX",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					1
+				],
+				"standard" : "20"
+			},
+			"sourceIndexes" : 
+			[
+				0
+			]
+		}
+	],
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 2,
+			"id" : "logger::@07ba20a505e86bc175bb"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "candle::@ccf7f92d9196cf7053a7"
+		}
+	],
+	"id" : "md_example_async_api::@e0c8d3cabdffad1d3f96",
+	"link" : 
+	{
+		"commandFragments" : 
+		[
+			{
+				"fragment" : "-g",
+				"role" : "flags"
+			},
+			{
+				"fragment" : "",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "-lpthread",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "../candlelib/libcandle.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "-static-libstdc++",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "-static-libgcc",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "-lpthread",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "../commons/liblogger.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "/usr/lib/x86_64-linux-gnu/libusb-1.0.so",
+				"role" : "libraries"
+			}
+		],
+		"language" : "CXX"
+	},
+	"name" : "md_example_async_api",
+	"nameOnDisk" : "md_example_async_api",
+	"paths" : 
+	{
+		"build" : "candle_sdk/build/examples",
+		"source" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/examples"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				0
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/examples/cpp/md_example_async_api.cpp",
+			"sourceGroupIndex" : 0
+		}
+	],
+	"type" : "EXECUTABLE"
+}

@@ -1,0 +1,207 @@
+\doxysection{robotics\+\_\+layer\+::Motor Class Reference}
+\hypertarget{classrobotics__layer_1_1Motor}{}\label{classrobotics__layer_1_1Motor}\index{robotics\_layer::Motor@{robotics\_layer::Motor}}
+
+
+The \doxylink{classrobotics__layer_1_1Motor}{Motor} class provides a high-\/level interface for controlling a motor using the MAB SDK. It encapsulates the complexities of direct register manipulation and provides user-\/friendly methods for common motor operations such as initialization, control, and diagnostics.  
+
+
+
+
+{\ttfamily \#include $<$motor.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classrobotics__layer_1_1Motor_aaa656680bdc63bcc510fef0c5189e45b}{Motor}} (int motor\+Id, mab\+::\+Candle \texorpdfstring{$\ast$}{*}bus\+Instance)
+\begin{DoxyCompactList}\small\item\em Constructor for the \doxylink{classrobotics__layer_1_1Motor}{Motor} class. Initializes the motor driver with the given motor ID and bus instance. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classrobotics__layer_1_1Motor_a74f978d3e15b049fc1508b5b9efccaf9}{\texorpdfstring{$\sim$}{\string~}\+Motor}} ()
+\begin{DoxyCompactList}\small\item\em Destructor for the \doxylink{classrobotics__layer_1_1Motor}{Motor} class. Ensures that the motor is stopped and disabled before destruction to prevent any unintended behavior. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classrobotics__layer_1_1Motor_a183ad3cb5f851c4b8d66972c6dcdff3e}{initialize}} ()
+\begin{DoxyCompactList}\small\item\em Initializes the motor by setting a timeout and checking communication with the device. Returns true if initialization is successful, false otherwise. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classrobotics__layer_1_1Motor_afff08f9f53cdc0286d0381150b7fc263}{ready\+For\+Action}} ()
+\begin{DoxyCompactList}\small\item\em Checks if the motor is ready for action. Returns true if the motor is enabled and ready, false otherwise. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classrobotics__layer_1_1Motor_ab4802a8158bb61a7438a3b27e8e90b89}{stop\+And\+Disable}} ()
+\begin{DoxyCompactList}\small\item\em Stops the motor and disables it. This method checks if the motor is currently enabled before attempting to disable it, ensuring that it only performs actions when necessary. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classrobotics__layer_1_1Motor_a698bd11a60802b184b8bde4e5efd1a22}{set\+Target\+Position}} (float position)
+\begin{DoxyCompactList}\small\item\em Sets the target position of the motor synchronously. Returns true if the operation is successful, false otherwise. \end{DoxyCompactList}\item 
+float \mbox{\hyperlink{classrobotics__layer_1_1Motor_a3b36be30cf0106427c1d4ecc1f436bc7}{get\+Position}} ()
+\begin{DoxyCompactList}\small\item\em Retrieves the current position of the motor. The SDK returns a std\+::pair$<$float, Error\+\_\+t$>$, and this method extracts and returns just the float value representing the position. \end{DoxyCompactList}\item 
+std\+::future$<$ bool $>$ \mbox{\hyperlink{classrobotics__layer_1_1Motor_ab16c144695bb55de9f5c6ff4846584f5}{set\+Target\+Position\+Async}} (float position)
+\begin{DoxyCompactList}\small\item\em Sets the target position of the motor asynchronously. This method wraps the MAB SDK\textquotesingle{}s asynchronous functionality, returning a std\+::future$<$bool$>$ that indicates whether the operation was successful. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structrobotics__layer_1_1MotorStatus}{Motor\+Status}} \mbox{\hyperlink{classrobotics__layer_1_1Motor_a0ee42ef767f523ee102e18c56b906e9e}{get\+Status}} ()
+\begin{DoxyCompactList}\small\item\em Retrieves the current status of the motor, including whether it is enabled, its position, velocity, and any active status flags. This method reads the quick status register directly into the driver\textquotesingle{}s internal buffer and decodes it using the MDStatus structure to provide a comprehensive status report. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classrobotics__layer_1_1Motor_aff7e122a23128e785ac903cf4501ebf0}{test\+Latency}} ()
+\begin{DoxyCompactList}\small\item\em Tests the latency of the motor control system. This method calls the corresponding test\+Latency function in the MAB SDK, which is defined to return void. It serves as a diagnostic tool to measure and report latency in motor control operations. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+The \doxylink{classrobotics__layer_1_1Motor}{Motor} class provides a high-\/level interface for controlling a motor using the MAB SDK. It encapsulates the complexities of direct register manipulation and provides user-\/friendly methods for common motor operations such as initialization, control, and diagnostics. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classrobotics__layer_1_1Motor_aaa656680bdc63bcc510fef0c5189e45b}\label{classrobotics__layer_1_1Motor_aaa656680bdc63bcc510fef0c5189e45b} 
+\index{robotics\_layer::Motor@{robotics\_layer::Motor}!Motor@{Motor}}
+\index{Motor@{Motor}!robotics\_layer::Motor@{robotics\_layer::Motor}}
+\doxysubsubsection{\texorpdfstring{Motor()}{Motor()}}
+{\footnotesize\ttfamily robotics\+\_\+layer\+::\+Motor\+::\+Motor (\begin{DoxyParamCaption}\item[{int}]{motor\+Id,  }\item[{mab\+::\+Candle \texorpdfstring{$\ast$}{*}}]{bus\+Instance }\end{DoxyParamCaption})}
+
+
+
+Constructor for the \doxylink{classrobotics__layer_1_1Motor}{Motor} class. Initializes the motor driver with the given motor ID and bus instance. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em motor\+Id} & \\
+\hline
+{\em bus\+Instance} & ~\newline
+\\
+\hline
+{\em motor\+Id} & Unique identifier for the motor, used for communication and control purposes. \\
+\hline
+{\em bus\+Instance} & Pointer to the Candle instance used for communication with the motor driver. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classrobotics__layer_1_1Motor_a74f978d3e15b049fc1508b5b9efccaf9}\label{classrobotics__layer_1_1Motor_a74f978d3e15b049fc1508b5b9efccaf9} 
+\index{robotics\_layer::Motor@{robotics\_layer::Motor}!````~Motor@{\texorpdfstring{$\sim$}{\string~}Motor}}
+\index{````~Motor@{\texorpdfstring{$\sim$}{\string~}Motor}!robotics\_layer::Motor@{robotics\_layer::Motor}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}Motor()}{\string~Motor()}}
+{\footnotesize\ttfamily robotics\+\_\+layer\+::\+Motor\+::\texorpdfstring{$\sim$}{\string~}\+Motor (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Destructor for the \doxylink{classrobotics__layer_1_1Motor}{Motor} class. Ensures that the motor is stopped and disabled before destruction to prevent any unintended behavior. 
+
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classrobotics__layer_1_1Motor_a3b36be30cf0106427c1d4ecc1f436bc7}\label{classrobotics__layer_1_1Motor_a3b36be30cf0106427c1d4ecc1f436bc7} 
+\index{robotics\_layer::Motor@{robotics\_layer::Motor}!getPosition@{getPosition}}
+\index{getPosition@{getPosition}!robotics\_layer::Motor@{robotics\_layer::Motor}}
+\doxysubsubsection{\texorpdfstring{getPosition()}{getPosition()}}
+{\footnotesize\ttfamily float robotics\+\_\+layer\+::\+Motor\+::get\+Position (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Retrieves the current position of the motor. The SDK returns a std\+::pair$<$float, Error\+\_\+t$>$, and this method extracts and returns just the float value representing the position. 
+
+\begin{DoxyReturn}{Returns}
+The current position of the motor. 
+\end{DoxyReturn}
+\Hypertarget{classrobotics__layer_1_1Motor_a0ee42ef767f523ee102e18c56b906e9e}\label{classrobotics__layer_1_1Motor_a0ee42ef767f523ee102e18c56b906e9e} 
+\index{robotics\_layer::Motor@{robotics\_layer::Motor}!getStatus@{getStatus}}
+\index{getStatus@{getStatus}!robotics\_layer::Motor@{robotics\_layer::Motor}}
+\doxysubsubsection{\texorpdfstring{getStatus()}{getStatus()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structrobotics__layer_1_1MotorStatus}{Motor\+Status}} robotics\+\_\+layer\+::\+Motor\+::get\+Status (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Retrieves the current status of the motor, including whether it is enabled, its position, velocity, and any active status flags. This method reads the quick status register directly into the driver\textquotesingle{}s internal buffer and decodes it using the MDStatus structure to provide a comprehensive status report. 
+
+\begin{DoxyReturn}{Returns}
+\doxylink{structrobotics__layer_1_1MotorStatus}{Motor\+Status} struct containing the current status of the motor 
+\end{DoxyReturn}
+\Hypertarget{classrobotics__layer_1_1Motor_a183ad3cb5f851c4b8d66972c6dcdff3e}\label{classrobotics__layer_1_1Motor_a183ad3cb5f851c4b8d66972c6dcdff3e} 
+\index{robotics\_layer::Motor@{robotics\_layer::Motor}!initialize@{initialize}}
+\index{initialize@{initialize}!robotics\_layer::Motor@{robotics\_layer::Motor}}
+\doxysubsubsection{\texorpdfstring{initialize()}{initialize()}}
+{\footnotesize\ttfamily bool robotics\+\_\+layer\+::\+Motor\+::initialize (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Initializes the motor by setting a timeout and checking communication with the device. Returns true if initialization is successful, false otherwise. 
+
+\begin{DoxyReturn}{Returns}
+bool indicating if initialization was successful 
+\end{DoxyReturn}
+\Hypertarget{classrobotics__layer_1_1Motor_afff08f9f53cdc0286d0381150b7fc263}\label{classrobotics__layer_1_1Motor_afff08f9f53cdc0286d0381150b7fc263} 
+\index{robotics\_layer::Motor@{robotics\_layer::Motor}!readyForAction@{readyForAction}}
+\index{readyForAction@{readyForAction}!robotics\_layer::Motor@{robotics\_layer::Motor}}
+\doxysubsubsection{\texorpdfstring{readyForAction()}{readyForAction()}}
+{\footnotesize\ttfamily bool robotics\+\_\+layer\+::\+Motor\+::ready\+For\+Action (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Checks if the motor is ready for action. Returns true if the motor is enabled and ready, false otherwise. 
+
+\begin{DoxyReturn}{Returns}
+bool indicating if the motor is ready for action 
+\end{DoxyReturn}
+\Hypertarget{classrobotics__layer_1_1Motor_a698bd11a60802b184b8bde4e5efd1a22}\label{classrobotics__layer_1_1Motor_a698bd11a60802b184b8bde4e5efd1a22} 
+\index{robotics\_layer::Motor@{robotics\_layer::Motor}!setTargetPosition@{setTargetPosition}}
+\index{setTargetPosition@{setTargetPosition}!robotics\_layer::Motor@{robotics\_layer::Motor}}
+\doxysubsubsection{\texorpdfstring{setTargetPosition()}{setTargetPosition()}}
+{\footnotesize\ttfamily bool robotics\+\_\+layer\+::\+Motor\+::set\+Target\+Position (\begin{DoxyParamCaption}\item[{float}]{position }\end{DoxyParamCaption})}
+
+
+
+Sets the target position of the motor synchronously. Returns true if the operation is successful, false otherwise. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em position} & The desired target position for the motor. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+bool indicating if the operation was successful 
+\end{DoxyReturn}
+\Hypertarget{classrobotics__layer_1_1Motor_ab16c144695bb55de9f5c6ff4846584f5}\label{classrobotics__layer_1_1Motor_ab16c144695bb55de9f5c6ff4846584f5} 
+\index{robotics\_layer::Motor@{robotics\_layer::Motor}!setTargetPositionAsync@{setTargetPositionAsync}}
+\index{setTargetPositionAsync@{setTargetPositionAsync}!robotics\_layer::Motor@{robotics\_layer::Motor}}
+\doxysubsubsection{\texorpdfstring{setTargetPositionAsync()}{setTargetPositionAsync()}}
+{\footnotesize\ttfamily std\+::future$<$ bool $>$ robotics\+\_\+layer\+::\+Motor\+::set\+Target\+Position\+Async (\begin{DoxyParamCaption}\item[{float}]{position }\end{DoxyParamCaption})}
+
+
+
+Sets the target position of the motor asynchronously. This method wraps the MAB SDK\textquotesingle{}s asynchronous functionality, returning a std\+::future$<$bool$>$ that indicates whether the operation was successful. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em position} & The desired target position for the motor. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+std\+::future$<$bool$>$ indicating if the operation was successful ~\newline
+
+\end{DoxyReturn}
+
+\begin{DoxyParams}{Parameters}
+{\em position} & The desired target position for the motor. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+std\+::future$<$bool$>$ indicating if the operation was successful 
+\end{DoxyReturn}
+\Hypertarget{classrobotics__layer_1_1Motor_ab4802a8158bb61a7438a3b27e8e90b89}\label{classrobotics__layer_1_1Motor_ab4802a8158bb61a7438a3b27e8e90b89} 
+\index{robotics\_layer::Motor@{robotics\_layer::Motor}!stopAndDisable@{stopAndDisable}}
+\index{stopAndDisable@{stopAndDisable}!robotics\_layer::Motor@{robotics\_layer::Motor}}
+\doxysubsubsection{\texorpdfstring{stopAndDisable()}{stopAndDisable()}}
+{\footnotesize\ttfamily void robotics\+\_\+layer\+::\+Motor\+::stop\+And\+Disable (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Stops the motor and disables it. This method checks if the motor is currently enabled before attempting to disable it, ensuring that it only performs actions when necessary. 
+
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+\Hypertarget{classrobotics__layer_1_1Motor_aff7e122a23128e785ac903cf4501ebf0}\label{classrobotics__layer_1_1Motor_aff7e122a23128e785ac903cf4501ebf0} 
+\index{robotics\_layer::Motor@{robotics\_layer::Motor}!testLatency@{testLatency}}
+\index{testLatency@{testLatency}!robotics\_layer::Motor@{robotics\_layer::Motor}}
+\doxysubsubsection{\texorpdfstring{testLatency()}{testLatency()}}
+{\footnotesize\ttfamily void robotics\+\_\+layer\+::\+Motor\+::test\+Latency (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Tests the latency of the motor control system. This method calls the corresponding test\+Latency function in the MAB SDK, which is defined to return void. It serves as a diagnostic tool to measure and report latency in motor control operations. 
+
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+/home/joseph/\+CLion\+Projects/my\+\_\+candle/actuator/inc/\mbox{\hyperlink{motor_8h}{motor.\+h}}\item 
+/home/joseph/\+CLion\+Projects/my\+\_\+candle/actuator/src/\mbox{\hyperlink{library_8cpp}{library.\+cpp}}\end{DoxyCompactItemize}

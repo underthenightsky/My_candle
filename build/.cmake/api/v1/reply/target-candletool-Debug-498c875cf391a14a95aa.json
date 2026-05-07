@@ -1,0 +1,430 @@
+{
+	"artifacts" : 
+	[
+		{
+			"path" : "candle_sdk/build/candletool/candletool"
+		}
+	],
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_executable",
+			"install",
+			"target_link_libraries",
+			"add_compile_options",
+			"target_compile_options",
+			"add_compile_definitions",
+			"target_compile_definitions",
+			"target_include_directories"
+		],
+		"files" : 
+		[
+			"/home/joseph/CLionProjects/my_candle/CANdle-SDK/candletool/CMakeLists.txt",
+			"/home/joseph/CLionProjects/my_candle/CANdle-SDK/candlelib/CMakeLists.txt",
+			"/home/joseph/CLionProjects/my_candle/CANdle-SDK/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 32,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 124,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 34,
+				"parent" : 0
+			},
+			{
+				"file" : 1
+			},
+			{
+				"command" : 2,
+				"file" : 1,
+				"line" : 76,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 53,
+				"parent" : 0
+			},
+			{
+				"file" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 2,
+				"line" : 43,
+				"parent" : 7
+			},
+			{
+				"command" : 3,
+				"file" : 2,
+				"line" : 47,
+				"parent" : 7
+			},
+			{
+				"command" : 4,
+				"file" : 0,
+				"line" : 42,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 2,
+				"line" : 12,
+				"parent" : 7
+			},
+			{
+				"command" : 6,
+				"file" : 0,
+				"line" : 46,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 0,
+				"line" : 174,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 2,
+				"line" : 48,
+				"parent" : 7
+			},
+			{
+				"command" : 7,
+				"file" : 0,
+				"line" : 36,
+				"parent" : 0
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-g -std=c++20 -fPIE"
+				},
+				{
+					"backtrace" : 8,
+					"fragment" : "-Wfatal-errors"
+				},
+				{
+					"backtrace" : 8,
+					"fragment" : "-Wall"
+				},
+				{
+					"backtrace" : 8,
+					"fragment" : "-Wextra"
+				},
+				{
+					"backtrace" : 8,
+					"fragment" : "-Wpedantic"
+				},
+				{
+					"backtrace" : 8,
+					"fragment" : "-Wno-unused-parameter"
+				},
+				{
+					"backtrace" : 8,
+					"fragment" : "-Wno-missing-field-initializers"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Werror"
+				},
+				{
+					"backtrace" : 10,
+					"fragment" : "-g"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 11,
+					"define" : "CANDLESDK_VERSION=\"1.3.4\""
+				},
+				{
+					"backtrace" : 12,
+					"define" : "CANDLETOOL_VMAJOR=1"
+				},
+				{
+					"backtrace" : 12,
+					"define" : "CANDLETOOL_VMINOR=3"
+				},
+				{
+					"backtrace" : 12,
+					"define" : "CANDLETOOL_VREVISION=4"
+				},
+				{
+					"backtrace" : 12,
+					"define" : "CANDLETOOL_VTAG=r"
+				},
+				{
+					"backtrace" : 13,
+					"define" : "DEFAULT_CANDLETOOL_CONFIG_DIR=\"/etc/candletool/\""
+				},
+				{
+					"backtrace" : 14,
+					"define" : "WIN32_MEAN_AND_LEAN"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 15,
+					"path" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/candletool/include"
+				},
+				{
+					"backtrace" : 15,
+					"path" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/candletool/src/web_file_module"
+				},
+				{
+					"backtrace" : 15,
+					"path" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/candletool/3rd_party/mINI/src"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/candlelib/include"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/candlelib/src/MD"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/candlelib/src/pds"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/candlelib/src/can_bootloader"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/candlelib/src/communication_device"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/candlelib/src/communication_interface"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/candlelib/../commons/logger"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "/usr/include/libusb-1.0"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/commons/shared_data/."
+				},
+				{
+					"backtrace" : 3,
+					"path" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/commons/logger"
+				},
+				{
+					"backtrace" : 6,
+					"isSystem" : true,
+					"path" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/candletool/3rd_party/CLI11/include"
+				}
+			],
+			"language" : "CXX",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					1
+				],
+				"standard" : "20"
+			},
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9
+			]
+		}
+	],
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 3,
+			"id" : "logger::@07ba20a505e86bc175bb"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "candle::@ccf7f92d9196cf7053a7"
+		},
+		{
+			"backtrace" : 6,
+			"id" : "CLI11::@0eca456a7ef80c583b2c"
+		}
+	],
+	"id" : "candletool::@b893f3683aa3386aeabf",
+	"install" : 
+	{
+		"destinations" : 
+		[
+			{
+				"backtrace" : 2,
+				"path" : "bin"
+			}
+		],
+		"prefix" : 
+		{
+			"path" : "/usr/local"
+		}
+	},
+	"link" : 
+	{
+		"commandFragments" : 
+		[
+			{
+				"fragment" : "-g",
+				"role" : "flags"
+			},
+			{
+				"fragment" : "",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "../candlelib/libcandle.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "../commons/liblogger.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-lpthread",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "/usr/lib/x86_64-linux-gnu/libusb-1.0.so",
+				"role" : "libraries"
+			}
+		],
+		"language" : "CXX"
+	},
+	"name" : "candletool",
+	"nameOnDisk" : "candletool",
+	"paths" : 
+	{
+		"build" : "candle_sdk/build/candletool",
+		"source" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/candletool"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/candletool/src/candle_cli.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/candletool/src/canLoader.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/candletool/src/web_file_module/curl_handler.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/candletool/src/web_file_module/flasher.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/candletool/src/md_cli.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/candletool/src/mab_crc.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/candletool/src/mabFileParser.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/candletool/src/main.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/candletool/src/pds_cli.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/candletool/src/utilities.cpp",
+			"sourceGroupIndex" : 0
+		}
+	],
+	"type" : "EXECUTABLE"
+}

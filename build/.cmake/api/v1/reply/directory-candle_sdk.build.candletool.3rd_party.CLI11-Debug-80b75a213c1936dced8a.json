@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "candle_sdk/build/candletool/3rd_party/CLI11",
+		"source" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/candletool/3rd_party/CLI11"
+	}
+}

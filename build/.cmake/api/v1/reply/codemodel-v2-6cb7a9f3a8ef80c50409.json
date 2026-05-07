@@ -1,0 +1,594 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-f5ebdc15457944623624.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.15"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						15
+					]
+				},
+				{
+					"build" : "candle_sdk/build",
+					"childIndexes" : 
+					[
+						2,
+						8,
+						9,
+						14
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-candle_sdk.build-Debug-92773e4c1b395c9c483d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK"
+				},
+				{
+					"build" : "candle_sdk/build/commons",
+					"childIndexes" : 
+					[
+						3,
+						4,
+						7
+					],
+					"jsonFile" : "directory-candle_sdk.build.commons-Debug-a4681e0411cf56ce30a4.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 2,
+					"source" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/commons",
+					"targetIndexes" : 
+					[
+						8
+					]
+				},
+				{
+					"build" : "candle_sdk/build/commons/shared_data",
+					"jsonFile" : "directory-candle_sdk.build.commons.shared_data-Debug-fa6c831ccdeaf86d8639.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8"
+					},
+					"parentIndex" : 2,
+					"projectIndex" : 3,
+					"source" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/commons/shared_data"
+				},
+				{
+					"build" : "candle_sdk/build/commons/googletest",
+					"childIndexes" : 
+					[
+						5
+					],
+					"jsonFile" : "directory-candle_sdk.build.commons.googletest-Debug-6c1dbb4c07e591604264.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 2,
+					"projectIndex" : 4,
+					"source" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/commons/googletest"
+				},
+				{
+					"build" : "candle_sdk/build/commons/googletest/googlemock",
+					"childIndexes" : 
+					[
+						6
+					],
+					"jsonFile" : "directory-candle_sdk.build.commons.googletest.googlemock-Debug-8d4618fc0bbb045fd2c6.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 4,
+					"projectIndex" : 5,
+					"source" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/commons/googletest/googlemock",
+					"targetIndexes" : 
+					[
+						4,
+						5
+					]
+				},
+				{
+					"build" : "candle_sdk/build/commons/googletest/googletest",
+					"jsonFile" : "directory-candle_sdk.build.commons.googletest.googletest-Debug-7724e801b550d512fb6a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 5,
+					"projectIndex" : 6,
+					"source" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/commons/googletest/googletest",
+					"targetIndexes" : 
+					[
+						6,
+						7
+					]
+				},
+				{
+					"build" : "candle_sdk/build/commons/unit_test_runner",
+					"jsonFile" : "directory-candle_sdk.build.commons.unit_test_runner-Debug-bc6a3d5a05d296240f7e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 2,
+					"projectIndex" : 2,
+					"source" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/commons/unit_test_runner"
+				},
+				{
+					"build" : "candle_sdk/build/candlelib",
+					"jsonFile" : "directory-candle_sdk.build.candlelib-Debug-9cb9d69d84f9953f5281.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 7,
+					"source" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/candlelib",
+					"targetIndexes" : 
+					[
+						2
+					]
+				},
+				{
+					"build" : "candle_sdk/build/candletool",
+					"childIndexes" : 
+					[
+						10
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-candle_sdk.build.candletool-Debug-290122362f88a5328ed2.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/candletool",
+					"targetIndexes" : 
+					[
+						3
+					]
+				},
+				{
+					"build" : "candle_sdk/build/candletool/3rd_party/CLI11",
+					"childIndexes" : 
+					[
+						11,
+						12,
+						13
+					],
+					"jsonFile" : "directory-candle_sdk.build.candletool.3rd_party.CLI11-Debug-80b75a213c1936dced8a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"parentIndex" : 9,
+					"projectIndex" : 8,
+					"source" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/candletool/3rd_party/CLI11"
+				},
+				{
+					"build" : "candle_sdk/build/candletool/3rd_party/CLI11/fuzz",
+					"jsonFile" : "directory-candle_sdk.build.candletool.3rd_party.CLI11.fuzz-Debug-767ef0ecff6345af6f0a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"parentIndex" : 10,
+					"projectIndex" : 8,
+					"source" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/candletool/3rd_party/CLI11/fuzz"
+				},
+				{
+					"build" : "candle_sdk/build/candletool/3rd_party/CLI11/src",
+					"jsonFile" : "directory-candle_sdk.build.candletool.3rd_party.CLI11.src-Debug-41eba104102079000864.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"parentIndex" : 10,
+					"projectIndex" : 8,
+					"source" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/candletool/3rd_party/CLI11/src",
+					"targetIndexes" : 
+					[
+						0
+					]
+				},
+				{
+					"build" : "candle_sdk/build/candletool/3rd_party/CLI11/single-include",
+					"jsonFile" : "directory-candle_sdk.build.candletool.3rd_party.CLI11.single-include-Debug-76038ee74d649773fa56.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"parentIndex" : 10,
+					"projectIndex" : 8,
+					"source" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/candletool/3rd_party/CLI11/single-include"
+				},
+				{
+					"build" : "candle_sdk/build/examples",
+					"childIndexes" : 
+					[
+						15
+					],
+					"jsonFile" : "directory-candle_sdk.build.examples-Debug-97218475009a8e9f5b12.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 9,
+					"source" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/examples",
+					"targetIndexes" : 
+					[
+						1,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						16,
+						17,
+						18,
+						19
+					]
+				},
+				{
+					"build" : "candle_sdk/build/examples/unit_test",
+					"jsonFile" : "directory-candle_sdk.build.examples.unit_test-Debug-2e46f9feec1792365491.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8"
+					},
+					"parentIndex" : 14,
+					"projectIndex" : 9,
+					"source" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/examples/unit_test",
+					"targetIndexes" : 
+					[
+						20
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "myCandleProject",
+					"targetIndexes" : 
+					[
+						15
+					]
+				},
+				{
+					"childIndexes" : 
+					[
+						2,
+						7,
+						8,
+						9
+					],
+					"directoryIndexes" : 
+					[
+						1,
+						9
+					],
+					"name" : "candlesdk",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						3
+					]
+				},
+				{
+					"childIndexes" : 
+					[
+						3,
+						4
+					],
+					"directoryIndexes" : 
+					[
+						2,
+						7
+					],
+					"name" : "commons",
+					"parentIndex" : 1,
+					"targetIndexes" : 
+					[
+						8
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						3
+					],
+					"name" : "shared_data",
+					"parentIndex" : 2
+				},
+				{
+					"childIndexes" : 
+					[
+						5
+					],
+					"directoryIndexes" : 
+					[
+						4
+					],
+					"name" : "googletest-distribution",
+					"parentIndex" : 2
+				},
+				{
+					"childIndexes" : 
+					[
+						6
+					],
+					"directoryIndexes" : 
+					[
+						5
+					],
+					"name" : "gmock",
+					"parentIndex" : 4,
+					"targetIndexes" : 
+					[
+						4,
+						5
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						6
+					],
+					"name" : "gtest",
+					"parentIndex" : 5,
+					"targetIndexes" : 
+					[
+						6,
+						7
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						8
+					],
+					"name" : "candlelib",
+					"parentIndex" : 1,
+					"targetIndexes" : 
+					[
+						2
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						10,
+						11,
+						12,
+						13
+					],
+					"name" : "CLI11",
+					"parentIndex" : 1,
+					"targetIndexes" : 
+					[
+						0
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						14,
+						15
+					],
+					"name" : "examples",
+					"parentIndex" : 1,
+					"targetIndexes" : 
+					[
+						1,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						16,
+						17,
+						18,
+						19,
+						20
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 12,
+					"id" : "CLI11::@0eca456a7ef80c583b2c",
+					"jsonFile" : "target-CLI11-Debug-779b3709ad65567a9867.json",
+					"name" : "CLI11",
+					"projectIndex" : 8
+				},
+				{
+					"directoryIndex" : 14,
+					"id" : "app_template::@e0c8d3cabdffad1d3f96",
+					"jsonFile" : "target-app_template-Debug-6a6ce2337825eeb56d92.json",
+					"name" : "app_template",
+					"projectIndex" : 9
+				},
+				{
+					"directoryIndex" : 8,
+					"id" : "candle::@ccf7f92d9196cf7053a7",
+					"jsonFile" : "target-candle-Debug-5cc484c1a467f624ac26.json",
+					"name" : "candle",
+					"projectIndex" : 7
+				},
+				{
+					"directoryIndex" : 9,
+					"id" : "candletool::@b893f3683aa3386aeabf",
+					"jsonFile" : "target-candletool-Debug-498c875cf391a14a95aa.json",
+					"name" : "candletool",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "gmock::@088628308dc5fd77ee1b",
+					"jsonFile" : "target-gmock-Debug-a2a450970ac0eba589a6.json",
+					"name" : "gmock",
+					"projectIndex" : 5
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "gmock_main::@088628308dc5fd77ee1b",
+					"jsonFile" : "target-gmock_main-Debug-ed8a48e374642bf94ef7.json",
+					"name" : "gmock_main",
+					"projectIndex" : 5
+				},
+				{
+					"directoryIndex" : 6,
+					"id" : "gtest::@9560324fea3bb95e3d45",
+					"jsonFile" : "target-gtest-Debug-7e78271741af6889fa38.json",
+					"name" : "gtest",
+					"projectIndex" : 6
+				},
+				{
+					"directoryIndex" : 6,
+					"id" : "gtest_main::@9560324fea3bb95e3d45",
+					"jsonFile" : "target-gtest_main-Debug-bb1c322aa7ff74cd3038.json",
+					"name" : "gtest_main",
+					"projectIndex" : 6
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "logger::@07ba20a505e86bc175bb",
+					"jsonFile" : "target-logger-Debug-8c173ccbfa4f5f0a3792.json",
+					"name" : "logger",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 14,
+					"id" : "md_example_async_api::@e0c8d3cabdffad1d3f96",
+					"jsonFile" : "target-md_example_async_api-Debug-27e8cb61e4f1cdf06fed.json",
+					"name" : "md_example_async_api",
+					"projectIndex" : 9
+				},
+				{
+					"directoryIndex" : 14,
+					"id" : "md_example_diagnostics::@e0c8d3cabdffad1d3f96",
+					"jsonFile" : "target-md_example_diagnostics-Debug-1ba780c228226e833b6f.json",
+					"name" : "md_example_diagnostics",
+					"projectIndex" : 9
+				},
+				{
+					"directoryIndex" : 14,
+					"id" : "md_example_dual_chanel::@e0c8d3cabdffad1d3f96",
+					"jsonFile" : "target-md_example_dual_chanel-Debug-4a41fcbd3d378dca1473.json",
+					"name" : "md_example_dual_chanel",
+					"projectIndex" : 9
+				},
+				{
+					"directoryIndex" : 14,
+					"id" : "md_example_impedance::@e0c8d3cabdffad1d3f96",
+					"jsonFile" : "target-md_example_impedance-Debug-c8ebfc0b7ed178e91556.json",
+					"name" : "md_example_impedance",
+					"projectIndex" : 9
+				},
+				{
+					"directoryIndex" : 14,
+					"id" : "md_example_latency::@e0c8d3cabdffad1d3f96",
+					"jsonFile" : "target-md_example_latency-Debug-0517d04b53e8c079a244.json",
+					"name" : "md_example_latency",
+					"projectIndex" : 9
+				},
+				{
+					"directoryIndex" : 14,
+					"id" : "md_register_access::@e0c8d3cabdffad1d3f96",
+					"jsonFile" : "target-md_register_access-Debug-af4f835d05fa812f25d5.json",
+					"name" : "md_register_access",
+					"projectIndex" : 9
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "my_candle::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-my_candle-Debug-9a2147ce64f71fd39abe.json",
+					"name" : "my_candle",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 14,
+					"id" : "pds_example_braking_resistor::@e0c8d3cabdffad1d3f96",
+					"jsonFile" : "target-pds_example_braking_resistor-Debug-4c2f6c0bb7626cf46065.json",
+					"name" : "pds_example_braking_resistor",
+					"projectIndex" : 9
+				},
+				{
+					"directoryIndex" : 14,
+					"id" : "pds_example_isolated_converter::@e0c8d3cabdffad1d3f96",
+					"jsonFile" : "target-pds_example_isolated_converter-Debug-cc159deb7b952a0b4a68.json",
+					"name" : "pds_example_isolated_converter",
+					"projectIndex" : 9
+				},
+				{
+					"directoryIndex" : 14,
+					"id" : "pds_example_ping_and_status::@e0c8d3cabdffad1d3f96",
+					"jsonFile" : "target-pds_example_ping_and_status-Debug-f8889b0c9bb0d95def82.json",
+					"name" : "pds_example_ping_and_status",
+					"projectIndex" : 9
+				},
+				{
+					"directoryIndex" : 14,
+					"id" : "pds_example_power_stage::@e0c8d3cabdffad1d3f96",
+					"jsonFile" : "target-pds_example_power_stage-Debug-3e92bcedfef5f372e656.json",
+					"name" : "pds_example_power_stage",
+					"projectIndex" : 9
+				},
+				{
+					"directoryIndex" : 15,
+					"id" : "ut_example::@1c9cb11f522b73c818db",
+					"jsonFile" : "target-ut_example-Debug-d13e311566a24824b6ac.json",
+					"name" : "ut_example",
+					"projectIndex" : 9
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/joseph/CLionProjects/my_candle/build",
+		"source" : "/home/joseph/CLionProjects/my_candle/actuator"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

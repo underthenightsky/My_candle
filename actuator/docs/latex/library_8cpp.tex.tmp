@@ -1,0 +1,38 @@
+\doxysection{/home/joseph/\+CLion\+Projects/my\+\_\+candle/actuator/src/library.cpp File Reference}
+\hypertarget{library_8cpp}{}\label{library_8cpp}\index{/home/joseph/CLionProjects/my\_candle/actuator/src/library.cpp@{/home/joseph/CLionProjects/my\_candle/actuator/src/library.cpp}}
+
+
+cpp file for Motor class implementation, utilizing MAB SDK for motor control  
+
+
+{\ttfamily \#include "{}../inc/motor.\+h"{}}\newline
+{\ttfamily \#include $<$iostream$>$}\newline
+{\ttfamily \#include "{}MD.\+hpp"{}}\newline
+{\ttfamily \#include "{}candle.\+hpp"{}}\newline
+{\ttfamily \#include "{}MDStatus.\+hpp"{}}\newline
+{\ttfamily \#include "{}logger.\+hpp"{}}\newline
+Include dependency graph for library.\+cpp\+:
+% FIG 0
+\doxysubsubsection*{Namespaces}
+\begin{DoxyCompactItemize}
+\item 
+namespace \mbox{\hyperlink{namespacerobotics__layer}{robotics\+\_\+layer}}
+\begin{DoxyCompactList}\small\item\em The \doxylink{namespacerobotics__layer}{robotics\+\_\+layer} namespace encapsulates all classes and functions related to the motor control layer, providing a clean separation from other components of the system. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+cpp file for Motor class implementation, utilizing MAB SDK for motor control 
+
+~\newline
+ \begin{DoxyAuthor}{Author}
+your name (\href{mailto:you@domain.com}{\texttt{ you@domain.\+com}}) 
+\end{DoxyAuthor}
+\begin{DoxyVersion}{Version}
+0.\+1 
+\end{DoxyVersion}
+\begin{DoxyDate}{Date}
+2026-\/05-\/07
+\end{DoxyDate}
+\begin{DoxyCopyright}{Copyright}
+Copyright (c) 2026 
+\end{DoxyCopyright}

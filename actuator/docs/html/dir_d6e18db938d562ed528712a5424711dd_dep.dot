@@ -1,0 +1,12 @@
+digraph "/home/joseph/CLionProjects/my_candle/actuator/build/CMakeFiles/myCandleProject.dir/src"
+{
+ // LATEX_PDF_SIZE
+  bgcolor="transparent";
+  edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
+  node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
+  compound=true
+  subgraph clusterdir_754f92308bdc786e3cace062c43f572e {
+    graph [ bgcolor="#edf0f7", pencolor="grey50", label="myCandleProject.dir", fontname=Helvetica,fontsize=10 style="filled,dashed", URL="dir_754f92308bdc786e3cace062c43f572e.html",tooltip=""]
+  dir_d6e18db938d562ed528712a5424711dd [label="src", fillcolor="#edf0f7", color="grey25", style="filled,bold", URL="dir_d6e18db938d562ed528712a5424711dd.html",tooltip=""];
+  }
+}

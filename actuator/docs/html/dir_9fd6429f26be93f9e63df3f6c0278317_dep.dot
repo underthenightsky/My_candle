@@ -1,0 +1,17 @@
+digraph "/home/joseph/CLionProjects/my_candle/actuator/build/CANdle-SDK_build/commons"
+{
+ // LATEX_PDF_SIZE
+  bgcolor="transparent";
+  edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
+  node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
+  compound=true
+  subgraph clusterdir_a2f455bb000f24b6c2e37fff924156bd {
+    graph [ bgcolor="#edf0f7", pencolor="grey50", label="CANdle-SDK_build", fontname=Helvetica,fontsize=10 style="filled,dashed", URL="dir_a2f455bb000f24b6c2e37fff924156bd.html",tooltip=""]
+  subgraph clusterdir_9fd6429f26be93f9e63df3f6c0278317 {
+    graph [ bgcolor="#edf0f7", pencolor="grey25", label="", fontname=Helvetica,fontsize=10 style="filled,bold", URL="dir_9fd6429f26be93f9e63df3f6c0278317.html",tooltip=""]
+    dir_9fd6429f26be93f9e63df3f6c0278317 [shape=plaintext, label="commons"];
+  dir_95f8074e49ed2f8443cb6f7fb3f84580 [label="CMakeFiles", fillcolor="#a2b4d6", color="grey25", style="filled", URL="dir_95f8074e49ed2f8443cb6f7fb3f84580.html",tooltip=""];
+  dir_20f59d4e9aa3fee10bc416a9f2572b6b [label="googletest", fillcolor="#a2b4d6", color="grey25", style="filled", URL="dir_20f59d4e9aa3fee10bc416a9f2572b6b.html",tooltip=""];
+  }
+  }
+}

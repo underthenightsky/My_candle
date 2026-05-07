@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "candle_sdk/build/candlelib",
+		"source" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/candlelib"
+	}
+}

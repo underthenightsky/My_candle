@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "candle_sdk/build/commons/shared_data",
+		"source" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/commons/shared_data"
+	}
+}

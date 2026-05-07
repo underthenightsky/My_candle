@@ -1,0 +1,112 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"install"
+		],
+		"files" : 
+		[
+			"/home/joseph/CLionProjects/my_candle/CANdle-SDK/candletool/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 124,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 126,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 132,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 161,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 166,
+				"parent" : 0
+			}
+		]
+	},
+	"installers" : 
+	[
+		{
+			"backtrace" : 1,
+			"component" : "candletool",
+			"destination" : "bin",
+			"paths" : 
+			[
+				"candle_sdk/build/candletool/candletool"
+			],
+			"targetId" : "candletool::@b893f3683aa3386aeabf",
+			"targetIndex" : 3,
+			"type" : "target"
+		},
+		{
+			"backtrace" : 2,
+			"component" : "_configs",
+			"destination" : "/etc/candletool/config",
+			"paths" : 
+			[
+				"/home/joseph/CLionProjects/my_candle/CANdle-SDK/candletool/template_package/etc/candletool/config/motors"
+			],
+			"type" : "directory"
+		},
+		{
+			"backtrace" : 3,
+			"component" : "_configs",
+			"destination" : "/etc/candletool/config",
+			"paths" : 
+			[
+				"/home/joseph/CLionProjects/my_candle/CANdle-SDK/candletool/template_package/etc/candletool/config/candletool.ini",
+				"/home/joseph/CLionProjects/my_candle/CANdle-SDK/candletool/template_package/etc/candletool/config/web_files_metadata.ini"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 4,
+			"component" : "Unspecified",
+			"destination" : "/etc/udev/rules.d",
+			"paths" : 
+			[
+				"/home/joseph/CLionProjects/my_candle/CANdle-SDK/candletool/template_package/etc/udev/rules.d/99-candletool.rules"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 5,
+			"component" : "Unspecified",
+			"destination" : "/etc/candletool",
+			"isExcludeFromAll" : true,
+			"paths" : 
+			[
+				"/home/joseph/CLionProjects/my_candle/CANdle-SDK/template_package/etc/candletool/config/candletool.ini",
+				"/home/joseph/CLionProjects/my_candle/CANdle-SDK/candletool/template_package/etc/candletool/config/web_files_metadata.ini"
+			],
+			"type" : "file"
+		}
+	],
+	"paths" : 
+	{
+		"build" : "candle_sdk/build/candletool",
+		"source" : "/home/joseph/CLionProjects/my_candle/CANdle-SDK/candletool"
+	}
+}

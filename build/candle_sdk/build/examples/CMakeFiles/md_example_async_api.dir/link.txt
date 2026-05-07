@@ -1,0 +1,1 @@
+/usr/bin/g++ -g CMakeFiles/md_example_async_api.dir/cpp/md_example_async_api.cpp.o -o md_example_async_api  -lpthread ../candlelib/libcandle.a -static-libstdc++ -static-libgcc -lpthread ../commons/liblogger.a /usr/lib/x86_64-linux-gnu/libusb-1.0.so

@@ -1,0 +1,1 @@
+/usr/bin/g++ -g CMakeFiles/md_example_diagnostics.dir/cpp/md_example_diagnostics.cpp.o -o md_example_diagnostics  -lpthread ../candlelib/libcandle.a -static-libstdc++ -static-libgcc -lpthread ../commons/liblogger.a /usr/lib/x86_64-linux-gnu/libusb-1.0.so

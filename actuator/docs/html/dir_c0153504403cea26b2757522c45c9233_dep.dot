@@ -1,0 +1,16 @@
+digraph "/home/joseph/CLionProjects/my_candle/actuator/build/CANdle-SDK_build/examples/unit_test/CMakeFiles/ut_example.dir/home/joseph/CLionProjects/my_candle"
+{
+ // LATEX_PDF_SIZE
+  bgcolor="transparent";
+  edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
+  node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
+  compound=true
+  subgraph clusterdir_ac986d2a691c0939563170a2076b13c5 {
+    graph [ bgcolor="#edf0f7", pencolor="grey50", label="CLionProjects", fontname=Helvetica,fontsize=10 style="filled,dashed", URL="dir_ac986d2a691c0939563170a2076b13c5.html",tooltip=""]
+  subgraph clusterdir_c0153504403cea26b2757522c45c9233 {
+    graph [ bgcolor="#edf0f7", pencolor="grey25", label="", fontname=Helvetica,fontsize=10 style="filled,bold", URL="dir_c0153504403cea26b2757522c45c9233.html",tooltip=""]
+    dir_c0153504403cea26b2757522c45c9233 [shape=plaintext, label="my_candle"];
+  dir_68ffd1a75617a87c08d8b040eaf3329a [label="CANdle-SDK", fillcolor="#a2b4d6", color="grey25", style="filled", URL="dir_68ffd1a75617a87c08d8b040eaf3329a.html",tooltip=""];
+  }
+  }
+}
