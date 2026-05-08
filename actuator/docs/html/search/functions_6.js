@@ -1,4 +1,20 @@
 var searchData=
 [
-  ['_7emotor_0',['~Motor',['../classrobotics__layer_1_1Motor.html#a74f978d3e15b049fc1508b5b9efccaf9',1,'robotics_layer::Motor']]]
+  ['save_0',['save',['../classrobotics__layer_1_1Motor.html#a34bd76212809795b01fec0d92aadc421',1,'robotics_layer::Motor']]],
+  ['setcurrentlimit_1',['setCurrentLimit',['../classrobotics__layer_1_1Motor.html#aaec6ba04b3e83d9c6b877009980cea8a',1,'robotics_layer::Motor']]],
+  ['setimpedanceparams_2',['setImpedanceParams',['../classrobotics__layer_1_1Motor.html#abde615866c83114deaef51960bae79ba',1,'robotics_layer::Motor']]],
+  ['setmaxtorque_3',['setMaxTorque',['../classrobotics__layer_1_1Motor.html#a15d85e8c4f87812c7fbae02ecc11ba31',1,'robotics_layer::Motor']]],
+  ['setmotionmode_4',['setMotionMode',['../classrobotics__layer_1_1Motor.html#ac3d5d60c083a4e3fbd4cb004d43e623f',1,'robotics_layer::Motor']]],
+  ['setpositionpidparam_5',['setPositionPIDparam',['../classrobotics__layer_1_1Motor.html#ab373cb7ce24a62db331f58634e49b55a',1,'robotics_layer::Motor']]],
+  ['setpositionwindow_6',['setPositionWindow',['../classrobotics__layer_1_1Motor.html#a91d29e8c22afdefef900f3d66f47332b',1,'robotics_layer::Motor']]],
+  ['setprofileacceleration_7',['setProfileAcceleration',['../classrobotics__layer_1_1Motor.html#af6e4007e0afe6f5e1a2fc9ccba982324',1,'robotics_layer::Motor']]],
+  ['setprofiledeceleration_8',['setProfileDeceleration',['../classrobotics__layer_1_1Motor.html#a9c7be7fd0d1d2031e1f5f149990e6f6b',1,'robotics_layer::Motor']]],
+  ['setprofilevelocity_9',['setProfileVelocity',['../classrobotics__layer_1_1Motor.html#a9b91f969ff5992d8fc43b41084817cd7',1,'robotics_layer::Motor']]],
+  ['settargetposition_10',['setTargetPosition',['../classrobotics__layer_1_1Motor.html#a698bd11a60802b184b8bde4e5efd1a22',1,'robotics_layer::Motor']]],
+  ['settargetpositionasync_11',['setTargetPositionAsync',['../classrobotics__layer_1_1Motor.html#ab16c144695bb55de9f5c6ff4846584f5',1,'robotics_layer::Motor']]],
+  ['settargettorque_12',['setTargetTorque',['../classrobotics__layer_1_1Motor.html#adc1d17621da7c18d3fb7e14650f887cb',1,'robotics_layer::Motor']]],
+  ['settargetvelocity_13',['setTargetVelocity',['../classrobotics__layer_1_1Motor.html#aca1583fa2a215f0cc8029d9a89464e45',1,'robotics_layer::Motor']]],
+  ['settorquebandwidth_14',['setTorqueBandwidth',['../classrobotics__layer_1_1Motor.html#a24ccf46e057bbb53a0f33a2784160ec2',1,'robotics_layer::Motor']]],
+  ['setvelocitypidparam_15',['setVelocityPIDparam',['../classrobotics__layer_1_1Motor.html#a413c8fc516746491d78d3dd6ee6ef4dd',1,'robotics_layer::Motor']]],
+  ['stopanddisable_16',['stopAndDisable',['../classrobotics__layer_1_1Motor.html#ab4802a8158bb61a7438a3b27e8e90b89',1,'robotics_layer::Motor']]]
 ];

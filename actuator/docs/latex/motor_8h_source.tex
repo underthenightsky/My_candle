@@ -5,53 +5,141 @@
 \DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ MY\_CANDLE\_LIBRARY\_H}}
 \DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ MY\_CANDLE\_LIBRARY\_H}}
 \DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ "{}MD.hpp"{}}}
-\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#pragma\ once}}
-\DoxyCodeLine{00005\ }
-\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ <memory>}}
-\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ <string>}}
-\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ <future>}}
-\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#include\ <vector>}}
-\DoxyCodeLine{00014\ \textcolor{comment}{//\ Forward\ declarations}}
-\DoxyCodeLine{00015\ \textcolor{keyword}{namespace\ }mab\ \{}
-\DoxyCodeLine{00016\ \ \ \ \ \textcolor{keyword}{class\ }MD;}
-\DoxyCodeLine{00017\ \ \ \ \ \textcolor{keyword}{class\ }Candle;}
-\DoxyCodeLine{00018\ \}}
-\DoxyCodeLine{00020\ \textcolor{keyword}{namespace\ }\mbox{\hyperlink{namespacerobotics__layer}{robotics\_layer}}\ \{}
-\DoxyCodeLine{00022\ \ \ \ \ \textcolor{comment}{//\ A\ clean\ struct\ for\ user-\/facing\ telemetry}}
-\DoxyCodeLine{00023\ \ \ \ \ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structrobotics__layer_1_1MotorStatus}{MotorStatus}}\ \{}
-\DoxyCodeLine{00024\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{bool}\ isEnabled;}
-\DoxyCodeLine{00025\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{float}\ position;}
-\DoxyCodeLine{00026\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{float}\ velocity;}
-\DoxyCodeLine{00027\ \ \ \ \ \ \ \ \ std::vector<std::string>\ activeFlags;\ \textcolor{comment}{//\ Human-\/readable\ status\ flags}}
-\DoxyCodeLine{00028\ \ \ \ \ \};}
-\DoxyCodeLine{00030\ \ \ \ \ \textcolor{keyword}{class\ }\mbox{\hyperlink{classrobotics__layer_1_1Motor}{Motor}}\ \{}
-\DoxyCodeLine{00031\ \ \ \ \ \textcolor{keyword}{public}:}
-\DoxyCodeLine{00035\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classrobotics__layer_1_1Motor}{Motor}}(\textcolor{keywordtype}{int}\ motorId,\ mab::Candle*\ busInstance);}
-\DoxyCodeLine{00037\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classrobotics__layer_1_1Motor_a74f978d3e15b049fc1508b5b9efccaf9}{\string~Motor}}();}
-\DoxyCodeLine{00038\ }
-\DoxyCodeLine{00039\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ 1.\ SETUP\ \&\ STATE\ MANAGEMENT}}
-\DoxyCodeLine{00042\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classrobotics__layer_1_1Motor_a183ad3cb5f851c4b8d66972c6dcdff3e}{initialize}}();}
-\DoxyCodeLine{00045\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classrobotics__layer_1_1Motor_afff08f9f53cdc0286d0381150b7fc263}{readyForAction}}();}
-\DoxyCodeLine{00048\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classrobotics__layer_1_1Motor_ab4802a8158bb61a7438a3b27e8e90b89}{stopAndDisable}}();}
-\DoxyCodeLine{00049\ }
-\DoxyCodeLine{00050\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ 2.\ SYNCHRONOUS\ CONTROL}}
-\DoxyCodeLine{00054\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classrobotics__layer_1_1Motor_a698bd11a60802b184b8bde4e5efd1a22}{setTargetPosition}}(\textcolor{keywordtype}{float}\ position);}
-\DoxyCodeLine{00057\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{classrobotics__layer_1_1Motor_a3b36be30cf0106427c1d4ecc1f436bc7}{getPosition}}();}
-\DoxyCodeLine{00058\ }
-\DoxyCodeLine{00059\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ 3.\ ASYNCHRONOUS\ CONTROL}}
-\DoxyCodeLine{00063\ \ \ \ \ \ \ \ \ std::future<bool>\ \mbox{\hyperlink{classrobotics__layer_1_1Motor_ab16c144695bb55de9f5c6ff4846584f5}{setTargetPositionAsync}}(\textcolor{keywordtype}{float}\ position);}
-\DoxyCodeLine{00064\ }
-\DoxyCodeLine{00065\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ 4.\ DIAGNOSTICS\ \&\ TELEMETRY}}
-\DoxyCodeLine{00068\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{structrobotics__layer_1_1MotorStatus}{MotorStatus}}\ \mbox{\hyperlink{classrobotics__layer_1_1Motor_a0ee42ef767f523ee102e18c56b906e9e}{getStatus}}();}
-\DoxyCodeLine{00071\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classrobotics__layer_1_1Motor_aff7e122a23128e785ac903cf4501ebf0}{testLatency}}();}
-\DoxyCodeLine{00072\ }
-\DoxyCodeLine{00073\ \ \ \ \ \textcolor{keyword}{private}:}
-\DoxyCodeLine{00075\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ m\_id;}
-\DoxyCodeLine{00077\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{bool}\ m\_isEnabled;}
-\DoxyCodeLine{00079\ \ \ \ \ \ \ \ \ std::unique\_ptr<mab::MD>\ m\_driver;}
-\DoxyCodeLine{00080\ \ \ \ \ \};}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}MDStatus.hpp"{}}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ "{}mab\_types.hpp"{}}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ "{}md\_types.hpp"{}}}
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ "{}logger.hpp"{}}}
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#include\ "{}manufacturer\_data.hpp"{}}}
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ "{}candle\_types.hpp"{}}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ "{}candle.hpp"{}}}
+\DoxyCodeLine{00012\ }
+\DoxyCodeLine{00013\ }
+\DoxyCodeLine{00014\ \textcolor{preprocessor}{\#include\ <cstring>}}
+\DoxyCodeLine{00015\ }
+\DoxyCodeLine{00016\ \textcolor{preprocessor}{\#include\ <array>}}
+\DoxyCodeLine{00017\ \textcolor{preprocessor}{\#include\ <queue>}}
+\DoxyCodeLine{00018\ \textcolor{preprocessor}{\#include\ <type\_traits>}}
+\DoxyCodeLine{00019\ \textcolor{preprocessor}{\#include\ <utility>}}
+\DoxyCodeLine{00020\ \textcolor{preprocessor}{\#include\ <functional>}}
+\DoxyCodeLine{00021\ \textcolor{preprocessor}{\#include\ <tuple>}}
+\DoxyCodeLine{00022\ \textcolor{preprocessor}{\#include\ <map>}}
+\DoxyCodeLine{00023\ \textcolor{preprocessor}{\#include\ <unordered\_map>}}
+\DoxyCodeLine{00024\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00025\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00026\ \textcolor{preprocessor}{\#include\ <iomanip>}}
+\DoxyCodeLine{00027\ \textcolor{preprocessor}{\#include\ <future>}}
+\DoxyCodeLine{00028\ \textcolor{preprocessor}{\#include\ <memory>}}
+\DoxyCodeLine{00029\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00030\ \textcolor{preprocessor}{\#include\ <future>}}
+\DoxyCodeLine{00031\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00032\ \textcolor{preprocessor}{\#include\ <unordered\_map>}}
+\DoxyCodeLine{00037\ \textcolor{comment}{//\ Forward\ declarations}}
+\DoxyCodeLine{00038\ \textcolor{keyword}{namespace\ }mab\ \{}
+\DoxyCodeLine{00039\ \ \ \ \ \textcolor{keyword}{class\ }MD;}
+\DoxyCodeLine{00040\ \ \ \ \ \textcolor{keyword}{class\ }Candle;}
+\DoxyCodeLine{00041\ \}}
+\DoxyCodeLine{00043\ \textcolor{keyword}{namespace\ }\mbox{\hyperlink{namespacerobotics__layer}{robotics\_layer}}\ \{}
+\DoxyCodeLine{00045\ \ \ \ \ \textcolor{comment}{//\ A\ clean\ struct\ for\ user-\/facing\ telemetry}}
+\DoxyCodeLine{00046\ \ \ \ \ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structrobotics__layer_1_1MotorStatus}{MotorStatus}}\ \{}
+\DoxyCodeLine{00047\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{bool}\ isEnabled;}
+\DoxyCodeLine{00048\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{float}\ position;}
+\DoxyCodeLine{00049\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{float}\ velocity;}
+\DoxyCodeLine{00050\ \ \ \ \ \ \ \ \ std::vector<std::string>\ activeFlags;\ \textcolor{comment}{//\ Human-\/readable\ status\ flags}}
+\DoxyCodeLine{00051\ \ \ \ \ \};}
+\DoxyCodeLine{00053\ \ \ \ \ \textcolor{keyword}{class\ }\mbox{\hyperlink{classrobotics__layer_1_1Motor}{Motor}}\ \{}
+\DoxyCodeLine{00054\ \ \ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00058\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classrobotics__layer_1_1Motor}{Motor}}(\textcolor{keywordtype}{int}\ motorId,\ mab::Candle*\ busInstance);}
+\DoxyCodeLine{00060\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classrobotics__layer_1_1Motor_a74f978d3e15b049fc1508b5b9efccaf9}{\string~Motor}}();}
+\DoxyCodeLine{00061\ }
+\DoxyCodeLine{00062\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ 1.\ SETUP\ \&\ STATE\ MANAGEMENT}}
+\DoxyCodeLine{00065\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classrobotics__layer_1_1Motor_a183ad3cb5f851c4b8d66972c6dcdff3e}{initialize}}();}
+\DoxyCodeLine{00066\ }
+\DoxyCodeLine{00069\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classrobotics__layer_1_1Motor_accc05b9a03f2dac01db1aef956cfd460}{blink}}();}
+\DoxyCodeLine{00072\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classrobotics__layer_1_1Motor_ace65edd162b0e74c30e805a5ca030031}{reset}}();}
+\DoxyCodeLine{00073\ }
+\DoxyCodeLine{00076\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classrobotics__layer_1_1Motor_a3373808b71ebccda39e1f400efa0acd0}{clearErrors}}();}
+\DoxyCodeLine{00077\ }
+\DoxyCodeLine{00080\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classrobotics__layer_1_1Motor_a34bd76212809795b01fec0d92aadc421}{save}}();}
 \DoxyCodeLine{00081\ }
-\DoxyCodeLine{00082\ \}\ \textcolor{comment}{//\ namespace\ robotics\_layer}}
-\DoxyCodeLine{00083\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//\ MY\_CANDLE\_LIBRARY\_H}}
+\DoxyCodeLine{00084\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classrobotics__layer_1_1Motor_a3effab7f02f1d37c496a1d6e3874a4f4}{zero}}();}
+\DoxyCodeLine{00085\ }
+\DoxyCodeLine{00089\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classrobotics__layer_1_1Motor_aaec6ba04b3e83d9c6b877009980cea8a}{setCurrentLimit}}(\textcolor{keywordtype}{float}\ currentLimit\ \textcolor{comment}{/*A*/});}
+\DoxyCodeLine{00090\ }
+\DoxyCodeLine{00094\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classrobotics__layer_1_1Motor_a24ccf46e057bbb53a0f33a2784160ec2}{setTorqueBandwidth}}(u16\ torqueBandwidth\ \textcolor{comment}{/*Hz*/});}
+\DoxyCodeLine{00095\ }
+\DoxyCodeLine{00099\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classrobotics__layer_1_1Motor_ac3d5d60c083a4e3fbd4cb004d43e623f}{setMotionMode}}(mab::MdMode\_E\ mode);}
+\DoxyCodeLine{00100\ }
+\DoxyCodeLine{00107\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classrobotics__layer_1_1Motor_ab373cb7ce24a62db331f58634e49b55a}{setPositionPIDparam}}(\textcolor{keywordtype}{float}\ kp,\ \textcolor{keywordtype}{float}\ ki,\ \textcolor{keywordtype}{float}\ kd,\ \textcolor{keywordtype}{float}\ integralMax);}
+\DoxyCodeLine{00108\ }
+\DoxyCodeLine{00115\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classrobotics__layer_1_1Motor_a413c8fc516746491d78d3dd6ee6ef4dd}{setVelocityPIDparam}}(\textcolor{keywordtype}{float}\ kp,\ \textcolor{keywordtype}{float}\ ki,\ \textcolor{keywordtype}{float}\ kd,\ \textcolor{keywordtype}{float}\ integralMax);}
+\DoxyCodeLine{00116\ }
+\DoxyCodeLine{00121\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classrobotics__layer_1_1Motor_abde615866c83114deaef51960bae79ba}{setImpedanceParams}}(\textcolor{keywordtype}{float}\ kp,\ \textcolor{keywordtype}{float}\ kd);}
+\DoxyCodeLine{00122\ }
+\DoxyCodeLine{00126\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classrobotics__layer_1_1Motor_a15d85e8c4f87812c7fbae02ecc11ba31}{setMaxTorque}}(\textcolor{keywordtype}{float}\ maxTorque\ \textcolor{comment}{/*Nm*/});}
+\DoxyCodeLine{00127\ }
+\DoxyCodeLine{00131\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classrobotics__layer_1_1Motor_a9b91f969ff5992d8fc43b41084817cd7}{setProfileVelocity}}(\textcolor{keywordtype}{float}\ profileVelocity\ \textcolor{comment}{/*s\string^-\/1*/});}
+\DoxyCodeLine{00132\ }
+\DoxyCodeLine{00136\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classrobotics__layer_1_1Motor_af6e4007e0afe6f5e1a2fc9ccba982324}{setProfileAcceleration}}(\textcolor{keywordtype}{float}\ profileAcceleration\ \textcolor{comment}{/*s\string^-\/2*/});}
+\DoxyCodeLine{00137\ }
+\DoxyCodeLine{00141\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classrobotics__layer_1_1Motor_a9c7be7fd0d1d2031e1f5f149990e6f6b}{setProfileDeceleration}}(\textcolor{keywordtype}{float}\ profileDeceleration\ \textcolor{comment}{/*s\string^-\/2*/});}
+\DoxyCodeLine{00142\ }
+\DoxyCodeLine{00147\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classrobotics__layer_1_1Motor_a91d29e8c22afdefef900f3d66f47332b}{setPositionWindow}}(\textcolor{keywordtype}{float}\ windowSize\ \textcolor{comment}{/*rad*/});}
+\DoxyCodeLine{00148\ }
+\DoxyCodeLine{00149\ \ \ \ \ }
+\DoxyCodeLine{00153\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classrobotics__layer_1_1Motor_aca1583fa2a215f0cc8029d9a89464e45}{setTargetVelocity}}(\textcolor{keywordtype}{float}\ velocity\ \textcolor{comment}{/*rad/s*/});}
+\DoxyCodeLine{00154\ }
+\DoxyCodeLine{00158\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classrobotics__layer_1_1Motor_adc1d17621da7c18d3fb7e14650f887cb}{setTargetTorque}}(\textcolor{keywordtype}{float}\ torque\ \textcolor{comment}{/*Nm*/});}
+\DoxyCodeLine{00159\ }
+\DoxyCodeLine{00162\ \ \ \ \ \ \ \ \ std::unordered\_map<\ mab::MDStatus::QuickStatusBits,\ mab::MDStatus::StatusItem\_S>\ \ \ \mbox{\hyperlink{classrobotics__layer_1_1Motor_adf9213385fe0e5a3a4bcf816652e220b}{getQuickStatus}}();}
+\DoxyCodeLine{00163\ }
+\DoxyCodeLine{00166\ \ \ \ \ \ \ \ \ std::unordered\_map<mab::MDStatus::EncoderStatusBits,\ mab::MDStatus::StatusItem\_S>\ \ \mbox{\hyperlink{classrobotics__layer_1_1Motor_af4a9cf0ea98ea2fd2f2a70aa3a910f71}{getMainEncoderStatus}}();}
+\DoxyCodeLine{00167\ }
+\DoxyCodeLine{00170\ \ \ \ \ \ \ \ \ std::unordered\_map<mab::MDStatus::EncoderStatusBits,\ mab::MDStatus::StatusItem\_S>\ \mbox{\hyperlink{classrobotics__layer_1_1Motor_aaf228e8150eec4c3069c195f67803d5b}{getOutputEncoderStatus}}();}
+\DoxyCodeLine{00171\ }
+\DoxyCodeLine{00174\ \ \ \ \ \ \ \ \ std::unordered\_map<mab::MDStatus::CalibrationStatusBits,\ mab::MDStatus::StatusItem\_S>\ \ \ \ \mbox{\hyperlink{classrobotics__layer_1_1Motor_a7826fd934422a4c71984752ebb3fe524}{getCalibrationStatus}}();}
+\DoxyCodeLine{00175\ }
+\DoxyCodeLine{00178\ \ \ \ \ \ \ \ \ std::unordered\_map<mab::MDStatus::BridgeStatusBits,\ mab::MDStatus::StatusItem\_S>\ \mbox{\hyperlink{classrobotics__layer_1_1Motor_aa9da310e86e34c8a7f58bf2c4610c080}{getBridgeStatus}}();}
+\DoxyCodeLine{00179\ }
+\DoxyCodeLine{00182\ \ \ \ \ \ \ \ std::unordered\_map<mab::MDStatus::HardwareStatusBits,\ mab::MDStatus::StatusItem\_S>\ \ \mbox{\hyperlink{classrobotics__layer_1_1Motor_a31dd738767ce4db1d439314a8f469824}{getHardwareStatus}}();}
+\DoxyCodeLine{00183\ }
+\DoxyCodeLine{00186\ \ \ \ \ \ \ \ \ std::unordered\_map<mab::MDStatus::CommunicationStatusBits,\ mab::MDStatus::StatusItem\_S>\ \mbox{\hyperlink{classrobotics__layer_1_1Motor_af996e366b9b05fa8536eb73f407db9df}{getCommunicationStatus}}();}
+\DoxyCodeLine{00187\ }
+\DoxyCodeLine{00190\ \ \ \ \ \ \ \ \ std::unordered\_map<mab::MDStatus::MotionStatusBits,\ mab::MDStatus::StatusItem\_S>\ \ \mbox{\hyperlink{classrobotics__layer_1_1Motor_accc42db6f71abbb3cf2f90965f355536}{getMotionStatus}}();}
+\DoxyCodeLine{00191\ }
+\DoxyCodeLine{00192\ \ \ \ \ }
+\DoxyCodeLine{00193\ }
+\DoxyCodeLine{00196\ \ \ \ \ \ \ \ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{classrobotics__layer_1_1Motor_a4237681daa1df45be0a4a4982362efcd}{getVelocity}}();}
+\DoxyCodeLine{00197\ }
+\DoxyCodeLine{00200\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{classrobotics__layer_1_1Motor_a2d5cda99d9457986b759db896922f2c0}{getTorque}}();}
+\DoxyCodeLine{00201\ }
+\DoxyCodeLine{00204\ \ \ \ \ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{classrobotics__layer_1_1Motor_ad26d106242bbe26ff51132dbbf263a86}{getOutputEncoderPosition}}();}
+\DoxyCodeLine{00205\ }
+\DoxyCodeLine{00208\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{classrobotics__layer_1_1Motor_ac44e5cba4528b1290380ac2818cc6507}{getOutputEncoderVelocity}}();}
+\DoxyCodeLine{00209\ }
+\DoxyCodeLine{00212\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{classrobotics__layer_1_1Motor_a75f46de10c173e40826a0beb3c60fff2}{getTemperature}}();}
+\DoxyCodeLine{00213\ \ \ }
+\DoxyCodeLine{00216\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classrobotics__layer_1_1Motor_a82cb786d0ab4876c95755cae0c47f05b}{readyForAction}}(std::string\ *\ workingMode);}
+\DoxyCodeLine{00219\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classrobotics__layer_1_1Motor_ab4802a8158bb61a7438a3b27e8e90b89}{stopAndDisable}}();}
+\DoxyCodeLine{00220\ }
+\DoxyCodeLine{00221\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ 2.\ SYNCHRONOUS\ CONTROL}}
+\DoxyCodeLine{00225\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classrobotics__layer_1_1Motor_a698bd11a60802b184b8bde4e5efd1a22}{setTargetPosition}}(\textcolor{keywordtype}{float}\ position);}
+\DoxyCodeLine{00228\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{classrobotics__layer_1_1Motor_a3b36be30cf0106427c1d4ecc1f436bc7}{getPosition}}();}
+\DoxyCodeLine{00229\ }
+\DoxyCodeLine{00230\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ 3.\ ASYNCHRONOUS\ CONTROL}}
+\DoxyCodeLine{00234\ \ \ \ \ \ \ \ \ std::future<bool>\ \mbox{\hyperlink{classrobotics__layer_1_1Motor_ab16c144695bb55de9f5c6ff4846584f5}{setTargetPositionAsync}}(\textcolor{keywordtype}{float}\ position);}
+\DoxyCodeLine{00235\ }
+\DoxyCodeLine{00236\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ 4.\ DIAGNOSTICS\ \&\ TELEMETRY}}
+\DoxyCodeLine{00239\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{structrobotics__layer_1_1MotorStatus}{MotorStatus}}\ \mbox{\hyperlink{classrobotics__layer_1_1Motor_a0ee42ef767f523ee102e18c56b906e9e}{getStatus}}();}
+\DoxyCodeLine{00242\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classrobotics__layer_1_1Motor_aff7e122a23128e785ac903cf4501ebf0}{testLatency}}();}
+\DoxyCodeLine{00243\ }
+\DoxyCodeLine{00244\ \ \ \ \ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00246\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ m\_id;}
+\DoxyCodeLine{00248\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{bool}\ m\_isEnabled;}
+\DoxyCodeLine{00250\ \ \ \ \ \ \ \ \ std::unique\_ptr<mab::MD>\ m\_driver;}
+\DoxyCodeLine{00251\ \ \ \ \ \};}
+\DoxyCodeLine{00252\ }
+\DoxyCodeLine{00253\ \}\ \textcolor{comment}{//\ namespace\ robotics\_layer}}
+\DoxyCodeLine{00254\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//\ MY\_CANDLE\_LIBRARY\_H}}
 
 \end{DoxyCode}

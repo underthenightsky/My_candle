@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['initialize_0',['initialize',['../classrobotics__layer_1_1Motor.html#a183ad3cb5f851c4b8d66972c6dcdff3e',1,'robotics_layer::Motor']]]
+  ['clearerrors_0',['clearErrors',['../classrobotics__layer_1_1Motor.html#a3373808b71ebccda39e1f400efa0acd0',1,'robotics_layer::Motor']]]
 ];

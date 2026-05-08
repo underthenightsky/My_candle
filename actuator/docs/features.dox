@@ -1,0 +1,188 @@
+/**
+ * @file features.dox
+ * @brief Feature documentation for the Robotics Layer Motor Control Library
+ * @version 0.1
+ * @date 2026-05-07
+ */
+
+/**
+ * @page features Feature Overview
+ * @tableofcontents
+ *
+ * @section features_intro Introduction
+ *
+ * The Robotics Layer Motor Control Library provides a high-level C++ interface for
+ * controlling motors via the MAB SDK. It abstracts direct register manipulation and
+ * communication protocols, exposing a clean, user-friendly API organized around four
+ * functional pillars: Setup & State Management, Synchronous Control, Asynchronous
+ * Control, and Diagnostics & Telemetry.
+ *
+ * All motor functionality is exposed through the @ref robotics_layer::Motor class,
+ * which owns and manages an internal MAB SDK @c mab::MD driver instance via a
+ * @c std::unique_ptr, ensuring safe resource lifecycle management.
+ *
+ * ---
+ *
+ * @section features_setup 1. Setup & State Management
+ *
+ * These features cover initialization, configuration, and lifecycle management of
+ * a motor instance.
+ *
+ * @subsection feat_init Initialization
+ * - @ref robotics_layer::Motor::initialize() "initialize()" — Establishes communication
+ *   with the device, sets a watchdog timeout, and confirms the motor is reachable.
+ *   Returns @c true on success.
+ * - @ref robotics_layer::Motor::blink() "blink()" — Triggers the built-in LED blink
+ *   sequence for physical device identification on the bus.
+ * - @ref robotics_layer::Motor::reset() "reset()" — Performs a full driver reset.
+ * - @ref robotics_layer::Motor::clearErrors() "clearErrors()" — Clears any latched
+ *   fault or error flags present in the driver.
+ * - @ref robotics_layer::Motor::save() "save()" — Persists the current configuration
+ *   parameters to non-volatile memory on the device.
+ * - @ref robotics_layer::Motor::zero() "zero()" — Zeroes out the encoder's current
+ *   position, establishing the present position as the new reference origin.
+ *
+ * @subsection feat_limits Hardware Limits & Protections
+ * - @ref robotics_layer::Motor::setCurrentLimit() "setCurrentLimit(float)" — Sets the
+ *   peak phase current limit in Amperes to protect the motor winding.
+ * - @ref robotics_layer::Motor::setMaxTorque() "setMaxTorque(float)" — Clamps the
+ *   maximum output torque in Newton-metres, protecting mechanical load.
+ * - @ref robotics_layer::Motor::setTorqueBandwidth() "setTorqueBandwidth(uint16_t)" —
+ *   Configures the torque control loop update rate in Hz, tuning responsiveness vs.
+ *   stability.
+ *
+ * @subsection feat_mode Motion Mode Selection
+ * - @ref robotics_layer::Motor::setMotionMode() "setMotionMode(mab::MdMode_E)" —
+ *   Selects the active controller mode (e.g., position, velocity, torque, impedance).
+ *   All subsequent setpoint commands operate in the configured mode.
+ *
+ * @subsection feat_controllers Controller Tuning
+ * - @ref robotics_layer::Motor::setPositionPIDparam() "setPositionPIDparam(kp, ki, kd, integralMax)" —
+ *   Configures the proportional, integral, and derivative gains along with the
+ *   anti-windup integral clamp for the position control loop.
+ * - @ref robotics_layer::Motor::setVelocityPIDparam() "setVelocityPIDparam(kp, ki, kd, integralMax)" —
+ *   Configures the PID gains and integral clamp for the velocity control loop.
+ * - @ref robotics_layer::Motor::setImpedanceParams() "setImpedanceParams(kp, kd)" —
+ *   Sets the stiffness (@c kp) and damping (@c kd) coefficients for impedance
+ *   (spring-damper) control, enabling compliant interaction with the environment.
+ *
+ * @subsection feat_profile Profiled Motion Parameters
+ * - @ref robotics_layer::Motor::setProfileVelocity() "setProfileVelocity(float)" —
+ *   Sets the cruise velocity (rad/s) used during trapezoidal profile moves.
+ * - @ref robotics_layer::Motor::setProfileAcceleration() "setProfileAcceleration(float)" —
+ *   Sets the ramp-up acceleration (rad/s²) at the start of a profile move.
+ * - @ref robotics_layer::Motor::setProfileDeceleration() "setProfileDeceleration(float)" —
+ *   Sets the ramp-down deceleration (rad/s²) as the motor approaches the target.
+ * - @ref robotics_layer::Motor::setPositionWindow() "setPositionWindow(float)" —
+ *   Defines a symmetric tolerance band (in radians) around the target position.
+ *   The "position reached" flag is raised when the motor enters this window.
+ *
+ * @subsection feat_lifecycle Lifecycle & Safety
+ * - @ref robotics_layer::Motor::readyForAction() "readyForAction(std::string*)" —
+ *   Checks whether the motor is enabled and in a valid working mode. Writes the
+ *   current mode description to the provided string pointer for diagnostics.
+ * - @ref robotics_layer::Motor::stopAndDisable() "stopAndDisable()" — Gracefully halts
+ *   motion and disables the motor output stage. Called automatically by the destructor
+ *   to ensure safe shutdown.
+ *
+ * ---
+ *
+ * @section features_sync 2. Synchronous Control
+ *
+ * Blocking control methods that wait for acknowledgement before returning.
+ *
+ * @subsection feat_sync_pos Position Control
+ * - @ref robotics_layer::Motor::setTargetPosition() "setTargetPosition(float)" —
+ *   Commands the motor to move to the specified position (radians). Blocks until the
+ *   command is acknowledged. Returns @c true on success.
+ * - @ref robotics_layer::Motor::getPosition() "getPosition()" — Reads and returns the
+ *   current encoder position (radians) synchronously.
+ *
+ * @subsection feat_sync_vel Velocity Control
+ * - @ref robotics_layer::Motor::setTargetVelocity() "setTargetVelocity(float)" —
+ *   Sets the desired rotational velocity in rad/s.
+ *
+ * @subsection feat_sync_torque Torque Control
+ * - @ref robotics_layer::Motor::setTargetTorque() "setTargetTorque(float)" —
+ *   Commands a specific output torque in Newton-metres.
+ *
+ * ---
+ *
+ * @section features_async 3. Asynchronous Control
+ *
+ * Non-blocking control methods that return immediately, allowing the caller to
+ * perform other work while the command is being executed.
+ *
+ * @subsection feat_async_pos Async Position Control
+ * - @ref robotics_layer::Motor::setTargetPositionAsync() "setTargetPositionAsync(float)" —
+ *   Issues a position command asynchronously and returns a @c std::future<bool>.
+ *   The caller can @c .get() the future to determine success at a convenient time,
+ *   enabling concurrent motor control across multiple axes or integration with
+ *   event-driven architectures.
+ *
+ * ---
+ *
+ * @section features_diag 4. Diagnostics & Telemetry
+ *
+ * Read-back and health-monitoring features for real-time observability.
+ *
+ * @subsection feat_telemetry Real-Time Sensor Read-Back
+ * - @ref robotics_layer::Motor::getPosition() "getPosition()" — Current position (rad).
+ * - @ref robotics_layer::Motor::getVelocity() "getVelocity()" — Current velocity (rad/s).
+ * - @ref robotics_layer::Motor::getTorque() "getTorque()" — Current output torque (Nm).
+ * - @ref robotics_layer::Motor::getTemperature() "getTemperature()" — Motor winding
+ *   temperature in °C (range: 0–125 °C), useful for thermal protection monitoring.
+ * - @ref robotics_layer::Motor::getOutputEncoderPosition() "getOutputEncoderPosition()" —
+ *   Position from an optional external/output-side encoder (rad), for closed-loop
+ *   control on the load side.
+ * - @ref robotics_layer::Motor::getOutputEncoderVelocity() "getOutputEncoderVelocity()" —
+ *   Velocity from the external output encoder (rad/s).
+ *
+ * @subsection feat_status Structured Status Reporting
+ *
+ * All status methods return @c std::unordered_map instances keyed by strongly-typed
+ * enum bit positions, with each value being a @c mab::MDStatus::StatusItem_S descriptor
+ * containing the flag name, state, and human-readable description.
+ *
+ * | Method | Status Category |
+ * |--------|----------------|
+ * | @ref robotics_layer::Motor::getQuickStatus() "getQuickStatus()" | Top-level quick-glance operational flags |
+ * | @ref robotics_layer::Motor::getMainEncoderStatus() "getMainEncoderStatus()" | Primary encoder health & calibration state |
+ * | @ref robotics_layer::Motor::getOutputEncoderStatus() "getOutputEncoderStatus()" | External/output encoder health & calibration |
+ * | @ref robotics_layer::Motor::getCalibrationStatus() "getCalibrationStatus()" | Calibration procedure progress & results |
+ * | @ref robotics_layer::Motor::getBridgeStatus() "getBridgeStatus()" | Power bridge (FET) fault flags |
+ * | @ref robotics_layer::Motor::getHardwareStatus() "getHardwareStatus()" | Low-level hardware fault register |
+ * | @ref robotics_layer::Motor::getCommunicationStatus() "getCommunicationStatus()" | Bus communication health & timeout flags |
+ * | @ref robotics_layer::Motor::getMotionStatus() "getMotionStatus()" | Motion state machine flags (in-motion, target reached, etc.) |
+ *
+ * @subsection feat_hud High-Level Status Summary
+ * - @ref robotics_layer::Motor::getStatus() "getStatus()" — Returns a
+ *   @ref robotics_layer::MotorStatus "MotorStatus" struct aggregating the most
+ *   important telemetry into a single, convenient object:
+ *   - @c isEnabled — whether the motor output stage is active
+ *   - @c position — current position in radians
+ *   - @c velocity — current velocity in rad/s
+ *   - @c activeFlags — a @c std::vector<std::string> of all currently raised
+ *     human-readable status flag descriptions, suitable for logging and UI display
+ *
+ * @subsection feat_latency Latency Profiling
+ * - @ref robotics_layer::Motor::testLatency() "testLatency()" — Executes a round-trip
+ *   latency test on the communication bus and logs the result, providing a baseline
+ *   measurement for timing-sensitive control loops.
+ *
+ * ---
+ *
+ * @section features_design Design Notes
+ *
+ * - **Resource Safety** — The @c mab::MD driver is held in a @c std::unique_ptr,
+ *   guaranteeing deterministic cleanup. The destructor always calls @c stopAndDisable()
+ *   before releasing the driver.
+ * - **Namespace Isolation** — All public types reside in @c robotics_layer, keeping
+ *   them separate from the lower-level @c mab namespace used by the MAB SDK.
+ * - **Type-Safe Status Maps** — Status register decoding uses scoped enumerations
+ *   (@c QuickStatusBits, @c BridgeStatusBits, etc.) as map keys, preventing
+ *   accidental mixing of status categories at compile time.
+ * - **Future-Compatible Async API** — The @c std::future<bool> return type from
+ *   @c setTargetPositionAsync() is compatible with @c std::when_all / @c std::when_any
+ *   patterns and can be extended to multi-motor coordinated motion without API changes.
+ */

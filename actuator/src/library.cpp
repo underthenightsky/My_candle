@@ -19,6 +19,7 @@
 #include "MDStatus.hpp"
 #include "logger.hpp"
 
+
 /// @brief The Motor class provides a high-level interface for controlling a motor using the MAB SDK.
  /* The Motor class serves as a high-level abstraction for controlling a motor using the MAB SDK.
  * It encapsulates the complexities of direct register manipulation and provides a user-friendly
@@ -36,6 +37,7 @@
  */
 /// @brief Include necessary headers from the MAB SDK and standard library
 /// Note: The actual paths may need to be adjusted based on the project structure and SDK organization
+ #include <MD.hpp>
 namespace robotics_layer {
 /// @brief Constructor for the Motor class. Initializes the motor driver with the given motor ID and bus instance.
 /// @param motorId Unique identifier for the motor, used for communication and control purposes.
@@ -66,14 +68,22 @@ bool Motor::initialize() {
     // Evaluate the specific MAB Error_t enum
     return m_driver->init() == mab::MD::Error_t::OK;
 }
+/// @brief Zero out the position of the encoder. This method calls the corresponding zero function in the MAB SDK, which is defined to return an Error_t. It returns true if the operation was successful (i.e., if the result is OK), and false otherwise.
+/// @return bool indicating if the operation was successful
+bool Motor::zero() {
+    if (!m_driver) return false;
+    return m_driver->zero() == mab::MD::Error_t::OK;
+}
 /// @brief Checks if the motor is ready for action. Returns true if the motor is enabled and ready, false otherwise.
 /// @return bool indicating if the motor is ready for action
-bool Motor::readyForAction() {
+bool Motor::readyForAction(std::string * workingMode) {
     m_driver->zero();
-
+    std::string mode_str = *workingMode;
     // Using the specific MAB enum for motion mode
-    m_driver->setMotionMode(mab::MdMode_E::IMPEDANCE);
-
+    m_driver->setMotionMode(mode_str == "position" ? mab::MdMode_E::POSITION_PID :
+                             mode_str == "velocity" ? mab::MdMode_E::VELOCITY_PID :
+                             mode_str == "impedance" ? mab::MdMode_E::IMPEDANCE :
+                             mab::MdMode_E::IDLE);
     if (m_driver->enable() == mab::MD::Error_t::OK) {
         m_isEnabled = true;
         return true;
@@ -104,8 +114,85 @@ float Motor::getPosition() {
     // The SDK returns std::pair<float, Error_t>. We extract the float (.first).
     return m_driver->getPosition().first;
 }
+bool Motor::blink() {
+  auto result = m_driver->blink();
+    if (result != mab::MD::Error_t::OK)
+    {
+        cout<<"Blink Failed";
+        return false;
+    }
+   cout <<"Blink Successful";
+    return true;
+}
 
-// =========================================================================
+bool Motor::reset() {
+   auto result = m_driver->reset();
+    if (result != mab::MD::Error_t::OK)
+    {
+
+        cout<<"Driver Reset Unsuccessful";
+        return false;
+    }
+    cout<<"Driver Reset Successful";
+    return true;
+}
+    bool Motor::clearErrors() {
+
+    auto result = m_driver->clearErrors();
+    if (result != mab::MD::Error_t::OK)
+    {
+        cout<<"Failed to clear driver Errors";
+        return false;
+    }
+    cout<<"Driver errors are cleared";
+    return true;
+}
+    bool Motor::save() {
+    auto result = m_driver->save();
+    if (result != mab::MD::Error_t::OK)
+    {
+        cout<<"Failed to save";
+        return false;
+    }
+    cout<<"Saved Successfully";
+    return true;
+}
+
+    bool Motor::setCurrentLimit(float currentLimit) {
+    auto result = m_driver->setCurrentLimit(currentLimit);
+    if (result != mab::MD::Error_t::OK)
+    {
+        cout<<"Failed to set current limit";
+        return false;
+    }
+    cout<<"Successfully set current limit";
+    return true;
+    }
+
+    bool Motor::setTorqueBandwidth(u16 torqueBandwidth) {
+    auto result = m_driver->setTorqueBandwidth(torqueBandwidth);
+    if (result != mab::MD::Error_t::OK)
+    {
+        cout<<"Failed to set torque bandwidth ";
+        return false;
+    }
+    cout<<"Successfully set torque bandwidth";
+    return true;
+    }
+    bool Motor::setMotionMode(std::string * actionMode) {
+    mab::mdMode_E mabActionMode= *actionMode;
+    auto result = m_driver->setMotionMode(mabActionMode);
+    if (result != mab::MD::Error_t::OK)
+    {
+        cout<<"Failed to set Action Mode ";
+        return false;
+    }
+    cout<<"Successfully set Action Mode";
+    return true;
+
+}
+
+    // =========================================================================
 // 3. ASYNCHRONOUS CONTROL
 // =========================================================================
 /// @brief Sets the target position of the motor asynchronously. This method wraps the MAB SDK's asynchronous functionality, returning a std::future<bool> that indicates whether the operation was successful.

@@ -18,7 +18,70 @@ The \doxylink{classrobotics__layer_1_1Motor}{Motor} class provides a high-\/leve
 \begin{DoxyCompactList}\small\item\em Destructor for the \doxylink{classrobotics__layer_1_1Motor}{Motor} class. Ensures that the motor is stopped and disabled before destruction to prevent any unintended behavior. \end{DoxyCompactList}\item 
 bool \mbox{\hyperlink{classrobotics__layer_1_1Motor_a183ad3cb5f851c4b8d66972c6dcdff3e}{initialize}} ()
 \begin{DoxyCompactList}\small\item\em Initializes the motor by setting a timeout and checking communication with the device. Returns true if initialization is successful, false otherwise. \end{DoxyCompactList}\item 
-bool \mbox{\hyperlink{classrobotics__layer_1_1Motor_afff08f9f53cdc0286d0381150b7fc263}{ready\+For\+Action}} ()
+\Hypertarget{classrobotics__layer_1_1Motor_accc05b9a03f2dac01db1aef956cfd460}\label{classrobotics__layer_1_1Motor_accc05b9a03f2dac01db1aef956cfd460} 
+bool {\bfseries blink} ()
+\begin{DoxyCompactList}\small\item\em Blink the built-\/in LEDs return bool. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classrobotics__layer_1_1Motor_ace65edd162b0e74c30e805a5ca030031}{reset}} ()
+\begin{DoxyCompactList}\small\item\em Reset the driver. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classrobotics__layer_1_1Motor_a3373808b71ebccda39e1f400efa0acd0}{clear\+Errors}} ()
+\begin{DoxyCompactList}\small\item\em Clear errors present in the driver. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classrobotics__layer_1_1Motor_a34bd76212809795b01fec0d92aadc421}{save}} ()
+\begin{DoxyCompactList}\small\item\em Save configuration data to the memory. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classrobotics__layer_1_1Motor_a3effab7f02f1d37c496a1d6e3874a4f4}{zero}} ()
+\begin{DoxyCompactList}\small\item\em Zero out the position of the encoder. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classrobotics__layer_1_1Motor_aaec6ba04b3e83d9c6b877009980cea8a}{set\+Current\+Limit}} (float current\+Limit)
+\begin{DoxyCompactList}\small\item\em Set current limit associated with motor that is driven. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classrobotics__layer_1_1Motor_a24ccf46e057bbb53a0f33a2784160ec2}{set\+Torque\+Bandwidth}} (u16 torque\+Bandwidth)
+\begin{DoxyCompactList}\small\item\em Set update rate for the torque control loop. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classrobotics__layer_1_1Motor_ac3d5d60c083a4e3fbd4cb004d43e623f}{set\+Motion\+Mode}} (mab\+::\+Md\+Mode\+\_\+E mode)
+\begin{DoxyCompactList}\small\item\em Set controller mode. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classrobotics__layer_1_1Motor_ab373cb7ce24a62db331f58634e49b55a}{set\+Position\+PIDparam}} (float kp, float ki, float kd, float integral\+Max)
+\begin{DoxyCompactList}\small\item\em Set position controller PID parameters. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classrobotics__layer_1_1Motor_a413c8fc516746491d78d3dd6ee6ef4dd}{set\+Velocity\+PIDparam}} (float kp, float ki, float kd, float integral\+Max)
+\begin{DoxyCompactList}\small\item\em Set velocity controller PID parameters. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classrobotics__layer_1_1Motor_abde615866c83114deaef51960bae79ba}{set\+Impedance\+Params}} (float kp, float kd)
+\begin{DoxyCompactList}\small\item\em Set impedance controller parameters. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classrobotics__layer_1_1Motor_a15d85e8c4f87812c7fbae02ecc11ba31}{set\+Max\+Torque}} (float max\+Torque)
+\begin{DoxyCompactList}\small\item\em Set max torque to be output by the controller. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classrobotics__layer_1_1Motor_a9b91f969ff5992d8fc43b41084817cd7}{set\+Profile\+Velocity}} (float profile\+Velocity)
+\begin{DoxyCompactList}\small\item\em Set target velocity of the profile movement. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classrobotics__layer_1_1Motor_af6e4007e0afe6f5e1a2fc9ccba982324}{set\+Profile\+Acceleration}} (float profile\+Acceleration)
+\begin{DoxyCompactList}\small\item\em Set target profile acceleration when performing profile movement. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classrobotics__layer_1_1Motor_a9c7be7fd0d1d2031e1f5f149990e6f6b}{set\+Profile\+Deceleration}} (float profile\+Deceleration)
+\begin{DoxyCompactList}\small\item\em Set target profile deceleration when performing profile movement. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classrobotics__layer_1_1Motor_a91d29e8c22afdefef900f3d66f47332b}{set\+Position\+Window}} (float window\+Size)
+\begin{DoxyCompactList}\small\item\em Set the symmetrical position window at which position reached flag is raised. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classrobotics__layer_1_1Motor_aca1583fa2a215f0cc8029d9a89464e45}{set\+Target\+Velocity}} (float velocity)
+\begin{DoxyCompactList}\small\item\em Set target velocity. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classrobotics__layer_1_1Motor_adc1d17621da7c18d3fb7e14650f887cb}{set\+Target\+Torque}} (float torque)
+\begin{DoxyCompactList}\small\item\em Set target torque. \end{DoxyCompactList}\item 
+std\+::unordered\+\_\+map$<$ mab\+::\+MDStatus\+::\+Quick\+Status\+Bits, mab\+::\+MDStatus\+::\+Status\+Item\+\_\+S $>$ \mbox{\hyperlink{classrobotics__layer_1_1Motor_adf9213385fe0e5a3a4bcf816652e220b}{get\+Quick\+Status}} ()
+\begin{DoxyCompactList}\small\item\em Request quick status update. \end{DoxyCompactList}\item 
+std\+::unordered\+\_\+map$<$ mab\+::\+MDStatus\+::\+Encoder\+Status\+Bits, mab\+::\+MDStatus\+::\+Status\+Item\+\_\+S $>$ \mbox{\hyperlink{classrobotics__layer_1_1Motor_af4a9cf0ea98ea2fd2f2a70aa3a910f71}{get\+Main\+Encoder\+Status}} ()
+\begin{DoxyCompactList}\small\item\em Request main encoder status. \end{DoxyCompactList}\item 
+std\+::unordered\+\_\+map$<$ mab\+::\+MDStatus\+::\+Encoder\+Status\+Bits, mab\+::\+MDStatus\+::\+Status\+Item\+\_\+S $>$ \mbox{\hyperlink{classrobotics__layer_1_1Motor_aaf228e8150eec4c3069c195f67803d5b}{get\+Output\+Encoder\+Status}} ()
+\begin{DoxyCompactList}\small\item\em Request output encoder status. \end{DoxyCompactList}\item 
+std\+::unordered\+\_\+map$<$ mab\+::\+MDStatus\+::\+Calibration\+Status\+Bits, mab\+::\+MDStatus\+::\+Status\+Item\+\_\+S $>$ \mbox{\hyperlink{classrobotics__layer_1_1Motor_a7826fd934422a4c71984752ebb3fe524}{get\+Calibration\+Status}} ()
+\begin{DoxyCompactList}\small\item\em Request calibration status. \end{DoxyCompactList}\item 
+std\+::unordered\+\_\+map$<$ mab\+::\+MDStatus\+::\+Bridge\+Status\+Bits, mab\+::\+MDStatus\+::\+Status\+Item\+\_\+S $>$ \mbox{\hyperlink{classrobotics__layer_1_1Motor_aa9da310e86e34c8a7f58bf2c4610c080}{get\+Bridge\+Status}} ()
+\begin{DoxyCompactList}\small\item\em Request bridge status. \end{DoxyCompactList}\item 
+std\+::unordered\+\_\+map$<$ mab\+::\+MDStatus\+::\+Hardware\+Status\+Bits, mab\+::\+MDStatus\+::\+Status\+Item\+\_\+S $>$ \mbox{\hyperlink{classrobotics__layer_1_1Motor_a31dd738767ce4db1d439314a8f469824}{get\+Hardware\+Status}} ()
+\begin{DoxyCompactList}\small\item\em Request hardware status. \end{DoxyCompactList}\item 
+std\+::unordered\+\_\+map$<$ mab\+::\+MDStatus\+::\+Communication\+Status\+Bits, mab\+::\+MDStatus\+::\+Status\+Item\+\_\+S $>$ \mbox{\hyperlink{classrobotics__layer_1_1Motor_af996e366b9b05fa8536eb73f407db9df}{get\+Communication\+Status}} ()
+\begin{DoxyCompactList}\small\item\em Request communication status. \end{DoxyCompactList}\item 
+std\+::unordered\+\_\+map$<$ mab\+::\+MDStatus\+::\+Motion\+Status\+Bits, mab\+::\+MDStatus\+::\+Status\+Item\+\_\+S $>$ \mbox{\hyperlink{classrobotics__layer_1_1Motor_accc42db6f71abbb3cf2f90965f355536}{get\+Motion\+Status}} ()
+\begin{DoxyCompactList}\small\item\em Request motion status. \end{DoxyCompactList}\item 
+float \mbox{\hyperlink{classrobotics__layer_1_1Motor_a4237681daa1df45be0a4a4982362efcd}{get\+Velocity}} ()
+\begin{DoxyCompactList}\small\item\em Request current velocity of the MD. \end{DoxyCompactList}\item 
+float \mbox{\hyperlink{classrobotics__layer_1_1Motor_a2d5cda99d9457986b759db896922f2c0}{get\+Torque}} ()
+\begin{DoxyCompactList}\small\item\em Request current torque of the MD. \end{DoxyCompactList}\item 
+float \mbox{\hyperlink{classrobotics__layer_1_1Motor_ad26d106242bbe26ff51132dbbf263a86}{get\+Output\+Encoder\+Position}} ()
+\begin{DoxyCompactList}\small\item\em Request output position if external encoder is configured. \end{DoxyCompactList}\item 
+float \mbox{\hyperlink{classrobotics__layer_1_1Motor_ac44e5cba4528b1290380ac2818cc6507}{get\+Output\+Encoder\+Velocity}} ()
+\begin{DoxyCompactList}\small\item\em Request output velocity if external encoder is configured. \end{DoxyCompactList}\item 
+float \mbox{\hyperlink{classrobotics__layer_1_1Motor_a75f46de10c173e40826a0beb3c60fff2}{get\+Temperature}} ()
+\begin{DoxyCompactList}\small\item\em Request motor temperature. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classrobotics__layer_1_1Motor_a82cb786d0ab4876c95755cae0c47f05b}{ready\+For\+Action}} (std\+::string \texorpdfstring{$\ast$}{*}working\+Mode)
 \begin{DoxyCompactList}\small\item\em Checks if the motor is ready for action. Returns true if the motor is enabled and ready, false otherwise. \end{DoxyCompactList}\item 
 void \mbox{\hyperlink{classrobotics__layer_1_1Motor_ab4802a8158bb61a7438a3b27e8e90b89}{stop\+And\+Disable}} ()
 \begin{DoxyCompactList}\small\item\em Stops the motor and disables it. This method checks if the motor is currently enabled before attempting to disable it, ensuring that it only performs actions when necessary. \end{DoxyCompactList}\item 
@@ -76,6 +139,136 @@ void
 
 
 \doxysubsection{Member Function Documentation}
+\Hypertarget{classrobotics__layer_1_1Motor_a3373808b71ebccda39e1f400efa0acd0}\label{classrobotics__layer_1_1Motor_a3373808b71ebccda39e1f400efa0acd0} 
+\index{robotics\_layer::Motor@{robotics\_layer::Motor}!clearErrors@{clearErrors}}
+\index{clearErrors@{clearErrors}!robotics\_layer::Motor@{robotics\_layer::Motor}}
+\doxysubsubsection{\texorpdfstring{clearErrors()}{clearErrors()}}
+{\footnotesize\ttfamily bool robotics\+\_\+layer\+::\+Motor\+::clear\+Errors (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Clear errors present in the driver. 
+
+\begin{DoxyReturn}{Returns}
+bool 
+\end{DoxyReturn}
+\Hypertarget{classrobotics__layer_1_1Motor_aa9da310e86e34c8a7f58bf2c4610c080}\label{classrobotics__layer_1_1Motor_aa9da310e86e34c8a7f58bf2c4610c080} 
+\index{robotics\_layer::Motor@{robotics\_layer::Motor}!getBridgeStatus@{getBridgeStatus}}
+\index{getBridgeStatus@{getBridgeStatus}!robotics\_layer::Motor@{robotics\_layer::Motor}}
+\doxysubsubsection{\texorpdfstring{getBridgeStatus()}{getBridgeStatus()}}
+{\footnotesize\ttfamily std\+::unordered\+\_\+map$<$ mab\+::\+MDStatus\+::\+Bridge\+Status\+Bits, mab\+::\+MDStatus\+::\+Status\+Item\+\_\+S $>$ robotics\+\_\+layer\+::\+Motor\+::get\+Bridge\+Status (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Request bridge status. 
+
+\begin{DoxyReturn}{Returns}
+Bridge status map with bit positions as ids 
+\end{DoxyReturn}
+\Hypertarget{classrobotics__layer_1_1Motor_a7826fd934422a4c71984752ebb3fe524}\label{classrobotics__layer_1_1Motor_a7826fd934422a4c71984752ebb3fe524} 
+\index{robotics\_layer::Motor@{robotics\_layer::Motor}!getCalibrationStatus@{getCalibrationStatus}}
+\index{getCalibrationStatus@{getCalibrationStatus}!robotics\_layer::Motor@{robotics\_layer::Motor}}
+\doxysubsubsection{\texorpdfstring{getCalibrationStatus()}{getCalibrationStatus()}}
+{\footnotesize\ttfamily std\+::unordered\+\_\+map$<$ mab\+::\+MDStatus\+::\+Calibration\+Status\+Bits, mab\+::\+MDStatus\+::\+Status\+Item\+\_\+S $>$ robotics\+\_\+layer\+::\+Motor\+::get\+Calibration\+Status (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Request calibration status. 
+
+\begin{DoxyReturn}{Returns}
+Calibration status map with bit positions as ids 
+\end{DoxyReturn}
+\Hypertarget{classrobotics__layer_1_1Motor_af996e366b9b05fa8536eb73f407db9df}\label{classrobotics__layer_1_1Motor_af996e366b9b05fa8536eb73f407db9df} 
+\index{robotics\_layer::Motor@{robotics\_layer::Motor}!getCommunicationStatus@{getCommunicationStatus}}
+\index{getCommunicationStatus@{getCommunicationStatus}!robotics\_layer::Motor@{robotics\_layer::Motor}}
+\doxysubsubsection{\texorpdfstring{getCommunicationStatus()}{getCommunicationStatus()}}
+{\footnotesize\ttfamily std\+::unordered\+\_\+map$<$ mab\+::\+MDStatus\+::\+Communication\+Status\+Bits, mab\+::\+MDStatus\+::\+Status\+Item\+\_\+S $>$ robotics\+\_\+layer\+::\+Motor\+::get\+Communication\+Status (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Request communication status. 
+
+\begin{DoxyReturn}{Returns}
+Communication status map with bit positions as ids 
+\end{DoxyReturn}
+\Hypertarget{classrobotics__layer_1_1Motor_a31dd738767ce4db1d439314a8f469824}\label{classrobotics__layer_1_1Motor_a31dd738767ce4db1d439314a8f469824} 
+\index{robotics\_layer::Motor@{robotics\_layer::Motor}!getHardwareStatus@{getHardwareStatus}}
+\index{getHardwareStatus@{getHardwareStatus}!robotics\_layer::Motor@{robotics\_layer::Motor}}
+\doxysubsubsection{\texorpdfstring{getHardwareStatus()}{getHardwareStatus()}}
+{\footnotesize\ttfamily std\+::unordered\+\_\+map$<$ mab\+::\+MDStatus\+::\+Hardware\+Status\+Bits, mab\+::\+MDStatus\+::\+Status\+Item\+\_\+S $>$ robotics\+\_\+layer\+::\+Motor\+::get\+Hardware\+Status (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Request hardware status. 
+
+\begin{DoxyReturn}{Returns}
+Hardware status map with bit positions as ids 
+\end{DoxyReturn}
+\Hypertarget{classrobotics__layer_1_1Motor_af4a9cf0ea98ea2fd2f2a70aa3a910f71}\label{classrobotics__layer_1_1Motor_af4a9cf0ea98ea2fd2f2a70aa3a910f71} 
+\index{robotics\_layer::Motor@{robotics\_layer::Motor}!getMainEncoderStatus@{getMainEncoderStatus}}
+\index{getMainEncoderStatus@{getMainEncoderStatus}!robotics\_layer::Motor@{robotics\_layer::Motor}}
+\doxysubsubsection{\texorpdfstring{getMainEncoderStatus()}{getMainEncoderStatus()}}
+{\footnotesize\ttfamily std\+::unordered\+\_\+map$<$ mab\+::\+MDStatus\+::\+Encoder\+Status\+Bits, mab\+::\+MDStatus\+::\+Status\+Item\+\_\+S $>$ robotics\+\_\+layer\+::\+Motor\+::get\+Main\+Encoder\+Status (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Request main encoder status. 
+
+\begin{DoxyReturn}{Returns}
+Main encoder status map with bit positions as ids 
+\end{DoxyReturn}
+\Hypertarget{classrobotics__layer_1_1Motor_accc42db6f71abbb3cf2f90965f355536}\label{classrobotics__layer_1_1Motor_accc42db6f71abbb3cf2f90965f355536} 
+\index{robotics\_layer::Motor@{robotics\_layer::Motor}!getMotionStatus@{getMotionStatus}}
+\index{getMotionStatus@{getMotionStatus}!robotics\_layer::Motor@{robotics\_layer::Motor}}
+\doxysubsubsection{\texorpdfstring{getMotionStatus()}{getMotionStatus()}}
+{\footnotesize\ttfamily std\+::unordered\+\_\+map$<$ mab\+::\+MDStatus\+::\+Motion\+Status\+Bits, mab\+::\+MDStatus\+::\+Status\+Item\+\_\+S $>$ robotics\+\_\+layer\+::\+Motor\+::get\+Motion\+Status (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Request motion status. 
+
+\begin{DoxyReturn}{Returns}
+Motion status map with bit positions as ids 
+\end{DoxyReturn}
+\Hypertarget{classrobotics__layer_1_1Motor_ad26d106242bbe26ff51132dbbf263a86}\label{classrobotics__layer_1_1Motor_ad26d106242bbe26ff51132dbbf263a86} 
+\index{robotics\_layer::Motor@{robotics\_layer::Motor}!getOutputEncoderPosition@{getOutputEncoderPosition}}
+\index{getOutputEncoderPosition@{getOutputEncoderPosition}!robotics\_layer::Motor@{robotics\_layer::Motor}}
+\doxysubsubsection{\texorpdfstring{getOutputEncoderPosition()}{getOutputEncoderPosition()}}
+{\footnotesize\ttfamily float robotics\+\_\+layer\+::\+Motor\+::get\+Output\+Encoder\+Position (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Request output position if external encoder is configured. 
+
+\begin{DoxyReturn}{Returns}
+Position in radians 
+\end{DoxyReturn}
+\Hypertarget{classrobotics__layer_1_1Motor_aaf228e8150eec4c3069c195f67803d5b}\label{classrobotics__layer_1_1Motor_aaf228e8150eec4c3069c195f67803d5b} 
+\index{robotics\_layer::Motor@{robotics\_layer::Motor}!getOutputEncoderStatus@{getOutputEncoderStatus}}
+\index{getOutputEncoderStatus@{getOutputEncoderStatus}!robotics\_layer::Motor@{robotics\_layer::Motor}}
+\doxysubsubsection{\texorpdfstring{getOutputEncoderStatus()}{getOutputEncoderStatus()}}
+{\footnotesize\ttfamily std\+::unordered\+\_\+map$<$ mab\+::\+MDStatus\+::\+Encoder\+Status\+Bits, mab\+::\+MDStatus\+::\+Status\+Item\+\_\+S $>$ robotics\+\_\+layer\+::\+Motor\+::get\+Output\+Encoder\+Status (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Request output encoder status. 
+
+\begin{DoxyReturn}{Returns}
+Output encoder status map with bit positions as ids 
+\end{DoxyReturn}
+\Hypertarget{classrobotics__layer_1_1Motor_ac44e5cba4528b1290380ac2818cc6507}\label{classrobotics__layer_1_1Motor_ac44e5cba4528b1290380ac2818cc6507} 
+\index{robotics\_layer::Motor@{robotics\_layer::Motor}!getOutputEncoderVelocity@{getOutputEncoderVelocity}}
+\index{getOutputEncoderVelocity@{getOutputEncoderVelocity}!robotics\_layer::Motor@{robotics\_layer::Motor}}
+\doxysubsubsection{\texorpdfstring{getOutputEncoderVelocity()}{getOutputEncoderVelocity()}}
+{\footnotesize\ttfamily float robotics\+\_\+layer\+::\+Motor\+::get\+Output\+Encoder\+Velocity (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Request output velocity if external encoder is configured. 
+
+\begin{DoxyReturn}{Returns}
+Velocity in radians per second 
+\end{DoxyReturn}
 \Hypertarget{classrobotics__layer_1_1Motor_a3b36be30cf0106427c1d4ecc1f436bc7}\label{classrobotics__layer_1_1Motor_a3b36be30cf0106427c1d4ecc1f436bc7} 
 \index{robotics\_layer::Motor@{robotics\_layer::Motor}!getPosition@{getPosition}}
 \index{getPosition@{getPosition}!robotics\_layer::Motor@{robotics\_layer::Motor}}
@@ -88,6 +281,19 @@ Retrieves the current position of the motor. The SDK returns a std\+::pair$<$flo
 
 \begin{DoxyReturn}{Returns}
 The current position of the motor. 
+\end{DoxyReturn}
+\Hypertarget{classrobotics__layer_1_1Motor_adf9213385fe0e5a3a4bcf816652e220b}\label{classrobotics__layer_1_1Motor_adf9213385fe0e5a3a4bcf816652e220b} 
+\index{robotics\_layer::Motor@{robotics\_layer::Motor}!getQuickStatus@{getQuickStatus}}
+\index{getQuickStatus@{getQuickStatus}!robotics\_layer::Motor@{robotics\_layer::Motor}}
+\doxysubsubsection{\texorpdfstring{getQuickStatus()}{getQuickStatus()}}
+{\footnotesize\ttfamily std\+::unordered\+\_\+map$<$ mab\+::\+MDStatus\+::\+Quick\+Status\+Bits, mab\+::\+MDStatus\+::\+Status\+Item\+\_\+S $>$ robotics\+\_\+layer\+::\+Motor\+::get\+Quick\+Status (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Request quick status update. 
+
+\begin{DoxyReturn}{Returns}
+Quick Status map with bit positions as ids 
 \end{DoxyReturn}
 \Hypertarget{classrobotics__layer_1_1Motor_a0ee42ef767f523ee102e18c56b906e9e}\label{classrobotics__layer_1_1Motor_a0ee42ef767f523ee102e18c56b906e9e} 
 \index{robotics\_layer::Motor@{robotics\_layer::Motor}!getStatus@{getStatus}}
@@ -102,6 +308,45 @@ Retrieves the current status of the motor, including whether it is enabled, its 
 \begin{DoxyReturn}{Returns}
 \doxylink{structrobotics__layer_1_1MotorStatus}{Motor\+Status} struct containing the current status of the motor 
 \end{DoxyReturn}
+\Hypertarget{classrobotics__layer_1_1Motor_a75f46de10c173e40826a0beb3c60fff2}\label{classrobotics__layer_1_1Motor_a75f46de10c173e40826a0beb3c60fff2} 
+\index{robotics\_layer::Motor@{robotics\_layer::Motor}!getTemperature@{getTemperature}}
+\index{getTemperature@{getTemperature}!robotics\_layer::Motor@{robotics\_layer::Motor}}
+\doxysubsubsection{\texorpdfstring{getTemperature()}{getTemperature()}}
+{\footnotesize\ttfamily float robotics\+\_\+layer\+::\+Motor\+::get\+Temperature (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Request motor temperature. 
+
+\begin{DoxyReturn}{Returns}
+Temperature in degrees celsius from 0 C to 125 C 
+\end{DoxyReturn}
+\Hypertarget{classrobotics__layer_1_1Motor_a2d5cda99d9457986b759db896922f2c0}\label{classrobotics__layer_1_1Motor_a2d5cda99d9457986b759db896922f2c0} 
+\index{robotics\_layer::Motor@{robotics\_layer::Motor}!getTorque@{getTorque}}
+\index{getTorque@{getTorque}!robotics\_layer::Motor@{robotics\_layer::Motor}}
+\doxysubsubsection{\texorpdfstring{getTorque()}{getTorque()}}
+{\footnotesize\ttfamily float robotics\+\_\+layer\+::\+Motor\+::get\+Torque (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Request current torque of the MD. 
+
+\begin{DoxyReturn}{Returns}
+Torque in Nm 
+\end{DoxyReturn}
+\Hypertarget{classrobotics__layer_1_1Motor_a4237681daa1df45be0a4a4982362efcd}\label{classrobotics__layer_1_1Motor_a4237681daa1df45be0a4a4982362efcd} 
+\index{robotics\_layer::Motor@{robotics\_layer::Motor}!getVelocity@{getVelocity}}
+\index{getVelocity@{getVelocity}!robotics\_layer::Motor@{robotics\_layer::Motor}}
+\doxysubsubsection{\texorpdfstring{getVelocity()}{getVelocity()}}
+{\footnotesize\ttfamily float robotics\+\_\+layer\+::\+Motor\+::get\+Velocity (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Request current velocity of the MD. 
+
+\begin{DoxyReturn}{Returns}
+Velocity in radians per second 
+\end{DoxyReturn}
 \Hypertarget{classrobotics__layer_1_1Motor_a183ad3cb5f851c4b8d66972c6dcdff3e}\label{classrobotics__layer_1_1Motor_a183ad3cb5f851c4b8d66972c6dcdff3e} 
 \index{robotics\_layer::Motor@{robotics\_layer::Motor}!initialize@{initialize}}
 \index{initialize@{initialize}!robotics\_layer::Motor@{robotics\_layer::Motor}}
@@ -115,11 +360,11 @@ Initializes the motor by setting a timeout and checking communication with the d
 \begin{DoxyReturn}{Returns}
 bool indicating if initialization was successful 
 \end{DoxyReturn}
-\Hypertarget{classrobotics__layer_1_1Motor_afff08f9f53cdc0286d0381150b7fc263}\label{classrobotics__layer_1_1Motor_afff08f9f53cdc0286d0381150b7fc263} 
+\Hypertarget{classrobotics__layer_1_1Motor_a82cb786d0ab4876c95755cae0c47f05b}\label{classrobotics__layer_1_1Motor_a82cb786d0ab4876c95755cae0c47f05b} 
 \index{robotics\_layer::Motor@{robotics\_layer::Motor}!readyForAction@{readyForAction}}
 \index{readyForAction@{readyForAction}!robotics\_layer::Motor@{robotics\_layer::Motor}}
 \doxysubsubsection{\texorpdfstring{readyForAction()}{readyForAction()}}
-{\footnotesize\ttfamily bool robotics\+\_\+layer\+::\+Motor\+::ready\+For\+Action (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+{\footnotesize\ttfamily bool robotics\+\_\+layer\+::\+Motor\+::ready\+For\+Action (\begin{DoxyParamCaption}\item[{std\+::string \texorpdfstring{$\ast$}{*}}]{working\+Mode }\end{DoxyParamCaption})}
 
 
 
@@ -127,6 +372,202 @@ Checks if the motor is ready for action. Returns true if the motor is enabled an
 
 \begin{DoxyReturn}{Returns}
 bool indicating if the motor is ready for action 
+\end{DoxyReturn}
+\Hypertarget{classrobotics__layer_1_1Motor_ace65edd162b0e74c30e805a5ca030031}\label{classrobotics__layer_1_1Motor_ace65edd162b0e74c30e805a5ca030031} 
+\index{robotics\_layer::Motor@{robotics\_layer::Motor}!reset@{reset}}
+\index{reset@{reset}!robotics\_layer::Motor@{robotics\_layer::Motor}}
+\doxysubsubsection{\texorpdfstring{reset()}{reset()}}
+{\footnotesize\ttfamily bool robotics\+\_\+layer\+::\+Motor\+::reset (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Reset the driver. 
+
+\begin{DoxyReturn}{Returns}
+bool 
+\end{DoxyReturn}
+\Hypertarget{classrobotics__layer_1_1Motor_a34bd76212809795b01fec0d92aadc421}\label{classrobotics__layer_1_1Motor_a34bd76212809795b01fec0d92aadc421} 
+\index{robotics\_layer::Motor@{robotics\_layer::Motor}!save@{save}}
+\index{save@{save}!robotics\_layer::Motor@{robotics\_layer::Motor}}
+\doxysubsubsection{\texorpdfstring{save()}{save()}}
+{\footnotesize\ttfamily void robotics\+\_\+layer\+::\+Motor\+::save (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Save configuration data to the memory. 
+
+\begin{DoxyReturn}{Returns}
+
+\end{DoxyReturn}
+\Hypertarget{classrobotics__layer_1_1Motor_aaec6ba04b3e83d9c6b877009980cea8a}\label{classrobotics__layer_1_1Motor_aaec6ba04b3e83d9c6b877009980cea8a} 
+\index{robotics\_layer::Motor@{robotics\_layer::Motor}!setCurrentLimit@{setCurrentLimit}}
+\index{setCurrentLimit@{setCurrentLimit}!robotics\_layer::Motor@{robotics\_layer::Motor}}
+\doxysubsubsection{\texorpdfstring{setCurrentLimit()}{setCurrentLimit()}}
+{\footnotesize\ttfamily void robotics\+\_\+layer\+::\+Motor\+::set\+Current\+Limit (\begin{DoxyParamCaption}\item[{float}]{current\+Limit }\end{DoxyParamCaption})}
+
+
+
+Set current limit associated with motor that is driven. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em current\+Limit} & Current limit in Amps \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+
+\end{DoxyReturn}
+\Hypertarget{classrobotics__layer_1_1Motor_abde615866c83114deaef51960bae79ba}\label{classrobotics__layer_1_1Motor_abde615866c83114deaef51960bae79ba} 
+\index{robotics\_layer::Motor@{robotics\_layer::Motor}!setImpedanceParams@{setImpedanceParams}}
+\index{setImpedanceParams@{setImpedanceParams}!robotics\_layer::Motor@{robotics\_layer::Motor}}
+\doxysubsubsection{\texorpdfstring{setImpedanceParams()}{setImpedanceParams()}}
+{\footnotesize\ttfamily void robotics\+\_\+layer\+::\+Motor\+::set\+Impedance\+Params (\begin{DoxyParamCaption}\item[{float}]{kp,  }\item[{float}]{kd }\end{DoxyParamCaption})}
+
+
+
+Set impedance controller parameters. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em kp} & \\
+\hline
+{\em kd} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+
+\end{DoxyReturn}
+\Hypertarget{classrobotics__layer_1_1Motor_a15d85e8c4f87812c7fbae02ecc11ba31}\label{classrobotics__layer_1_1Motor_a15d85e8c4f87812c7fbae02ecc11ba31} 
+\index{robotics\_layer::Motor@{robotics\_layer::Motor}!setMaxTorque@{setMaxTorque}}
+\index{setMaxTorque@{setMaxTorque}!robotics\_layer::Motor@{robotics\_layer::Motor}}
+\doxysubsubsection{\texorpdfstring{setMaxTorque()}{setMaxTorque()}}
+{\footnotesize\ttfamily void robotics\+\_\+layer\+::\+Motor\+::set\+Max\+Torque (\begin{DoxyParamCaption}\item[{float}]{max\+Torque }\end{DoxyParamCaption})}
+
+
+
+Set max torque to be output by the controller. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em max\+Torque} & max torque value in Nm \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+
+\end{DoxyReturn}
+\Hypertarget{classrobotics__layer_1_1Motor_ac3d5d60c083a4e3fbd4cb004d43e623f}\label{classrobotics__layer_1_1Motor_ac3d5d60c083a4e3fbd4cb004d43e623f} 
+\index{robotics\_layer::Motor@{robotics\_layer::Motor}!setMotionMode@{setMotionMode}}
+\index{setMotionMode@{setMotionMode}!robotics\_layer::Motor@{robotics\_layer::Motor}}
+\doxysubsubsection{\texorpdfstring{setMotionMode()}{setMotionMode()}}
+{\footnotesize\ttfamily void robotics\+\_\+layer\+::\+Motor\+::set\+Motion\+Mode (\begin{DoxyParamCaption}\item[{mab\+::\+Md\+Mode\+\_\+E}]{mode }\end{DoxyParamCaption})}
+
+
+
+Set controller mode. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em mode} & Mode selected \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+
+\end{DoxyReturn}
+\Hypertarget{classrobotics__layer_1_1Motor_ab373cb7ce24a62db331f58634e49b55a}\label{classrobotics__layer_1_1Motor_ab373cb7ce24a62db331f58634e49b55a} 
+\index{robotics\_layer::Motor@{robotics\_layer::Motor}!setPositionPIDparam@{setPositionPIDparam}}
+\index{setPositionPIDparam@{setPositionPIDparam}!robotics\_layer::Motor@{robotics\_layer::Motor}}
+\doxysubsubsection{\texorpdfstring{setPositionPIDparam()}{setPositionPIDparam()}}
+{\footnotesize\ttfamily void robotics\+\_\+layer\+::\+Motor\+::set\+Position\+PIDparam (\begin{DoxyParamCaption}\item[{float}]{kp,  }\item[{float}]{ki,  }\item[{float}]{kd,  }\item[{float}]{integral\+Max }\end{DoxyParamCaption})}
+
+
+
+Set position controller PID parameters. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em kp} & \\
+\hline
+{\em ki} & \\
+\hline
+{\em kd} & \\
+\hline
+{\em integral\+Max} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+
+\end{DoxyReturn}
+\Hypertarget{classrobotics__layer_1_1Motor_a91d29e8c22afdefef900f3d66f47332b}\label{classrobotics__layer_1_1Motor_a91d29e8c22afdefef900f3d66f47332b} 
+\index{robotics\_layer::Motor@{robotics\_layer::Motor}!setPositionWindow@{setPositionWindow}}
+\index{setPositionWindow@{setPositionWindow}!robotics\_layer::Motor@{robotics\_layer::Motor}}
+\doxysubsubsection{\texorpdfstring{setPositionWindow()}{setPositionWindow()}}
+{\footnotesize\ttfamily void robotics\+\_\+layer\+::\+Motor\+::set\+Position\+Window (\begin{DoxyParamCaption}\item[{float}]{window\+Size }\end{DoxyParamCaption})}
+
+
+
+Set the symmetrical position window at which position reached flag is raised. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em window\+Size} & size of the window in radians. Spans symmetrically around target position. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+
+\end{DoxyReturn}
+\Hypertarget{classrobotics__layer_1_1Motor_af6e4007e0afe6f5e1a2fc9ccba982324}\label{classrobotics__layer_1_1Motor_af6e4007e0afe6f5e1a2fc9ccba982324} 
+\index{robotics\_layer::Motor@{robotics\_layer::Motor}!setProfileAcceleration@{setProfileAcceleration}}
+\index{setProfileAcceleration@{setProfileAcceleration}!robotics\_layer::Motor@{robotics\_layer::Motor}}
+\doxysubsubsection{\texorpdfstring{setProfileAcceleration()}{setProfileAcceleration()}}
+{\footnotesize\ttfamily void robotics\+\_\+layer\+::\+Motor\+::set\+Profile\+Acceleration (\begin{DoxyParamCaption}\item[{float}]{profile\+Acceleration }\end{DoxyParamCaption})}
+
+
+
+Set target profile acceleration when performing profile movement. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em profile\+Acceleration} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+
+\end{DoxyReturn}
+\Hypertarget{classrobotics__layer_1_1Motor_a9c7be7fd0d1d2031e1f5f149990e6f6b}\label{classrobotics__layer_1_1Motor_a9c7be7fd0d1d2031e1f5f149990e6f6b} 
+\index{robotics\_layer::Motor@{robotics\_layer::Motor}!setProfileDeceleration@{setProfileDeceleration}}
+\index{setProfileDeceleration@{setProfileDeceleration}!robotics\_layer::Motor@{robotics\_layer::Motor}}
+\doxysubsubsection{\texorpdfstring{setProfileDeceleration()}{setProfileDeceleration()}}
+{\footnotesize\ttfamily void robotics\+\_\+layer\+::\+Motor\+::set\+Profile\+Deceleration (\begin{DoxyParamCaption}\item[{float}]{profile\+Deceleration }\end{DoxyParamCaption})}
+
+
+
+Set target profile deceleration when performing profile movement. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em profile\+Deceleration} & deceleration in s\texorpdfstring{$^\wedge$}{\string^}-\/2 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+
+\end{DoxyReturn}
+\Hypertarget{classrobotics__layer_1_1Motor_a9b91f969ff5992d8fc43b41084817cd7}\label{classrobotics__layer_1_1Motor_a9b91f969ff5992d8fc43b41084817cd7} 
+\index{robotics\_layer::Motor@{robotics\_layer::Motor}!setProfileVelocity@{setProfileVelocity}}
+\index{setProfileVelocity@{setProfileVelocity}!robotics\_layer::Motor@{robotics\_layer::Motor}}
+\doxysubsubsection{\texorpdfstring{setProfileVelocity()}{setProfileVelocity()}}
+{\footnotesize\ttfamily void robotics\+\_\+layer\+::\+Motor\+::set\+Profile\+Velocity (\begin{DoxyParamCaption}\item[{float}]{profile\+Velocity }\end{DoxyParamCaption})}
+
+
+
+Set target velocity of the profile movement. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em profile\+Velocity} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+
 \end{DoxyReturn}
 \Hypertarget{classrobotics__layer_1_1Motor_a698bd11a60802b184b8bde4e5efd1a22}\label{classrobotics__layer_1_1Motor_a698bd11a60802b184b8bde4e5efd1a22} 
 \index{robotics\_layer::Motor@{robotics\_layer::Motor}!setTargetPosition@{setTargetPosition}}
@@ -173,6 +614,84 @@ std\+::future$<$bool$>$ indicating if the operation was successful ~\newline
 \begin{DoxyReturn}{Returns}
 std\+::future$<$bool$>$ indicating if the operation was successful 
 \end{DoxyReturn}
+\Hypertarget{classrobotics__layer_1_1Motor_adc1d17621da7c18d3fb7e14650f887cb}\label{classrobotics__layer_1_1Motor_adc1d17621da7c18d3fb7e14650f887cb} 
+\index{robotics\_layer::Motor@{robotics\_layer::Motor}!setTargetTorque@{setTargetTorque}}
+\index{setTargetTorque@{setTargetTorque}!robotics\_layer::Motor@{robotics\_layer::Motor}}
+\doxysubsubsection{\texorpdfstring{setTargetTorque()}{setTargetTorque()}}
+{\footnotesize\ttfamily void robotics\+\_\+layer\+::\+Motor\+::set\+Target\+Torque (\begin{DoxyParamCaption}\item[{float}]{torque }\end{DoxyParamCaption})}
+
+
+
+Set target torque. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em torque} & target torque in Nm \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+
+\end{DoxyReturn}
+\Hypertarget{classrobotics__layer_1_1Motor_aca1583fa2a215f0cc8029d9a89464e45}\label{classrobotics__layer_1_1Motor_aca1583fa2a215f0cc8029d9a89464e45} 
+\index{robotics\_layer::Motor@{robotics\_layer::Motor}!setTargetVelocity@{setTargetVelocity}}
+\index{setTargetVelocity@{setTargetVelocity}!robotics\_layer::Motor@{robotics\_layer::Motor}}
+\doxysubsubsection{\texorpdfstring{setTargetVelocity()}{setTargetVelocity()}}
+{\footnotesize\ttfamily void robotics\+\_\+layer\+::\+Motor\+::set\+Target\+Velocity (\begin{DoxyParamCaption}\item[{float}]{velocity }\end{DoxyParamCaption})}
+
+
+
+Set target velocity. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em velocity} & target velocity in radians per second \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+
+\end{DoxyReturn}
+\Hypertarget{classrobotics__layer_1_1Motor_a24ccf46e057bbb53a0f33a2784160ec2}\label{classrobotics__layer_1_1Motor_a24ccf46e057bbb53a0f33a2784160ec2} 
+\index{robotics\_layer::Motor@{robotics\_layer::Motor}!setTorqueBandwidth@{setTorqueBandwidth}}
+\index{setTorqueBandwidth@{setTorqueBandwidth}!robotics\_layer::Motor@{robotics\_layer::Motor}}
+\doxysubsubsection{\texorpdfstring{setTorqueBandwidth()}{setTorqueBandwidth()}}
+{\footnotesize\ttfamily void robotics\+\_\+layer\+::\+Motor\+::set\+Torque\+Bandwidth (\begin{DoxyParamCaption}\item[{u16}]{torque\+Bandwidth }\end{DoxyParamCaption})}
+
+
+
+Set update rate for the torque control loop. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em torque\+Bandwidth} & Update rate in Hz \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+
+\end{DoxyReturn}
+\Hypertarget{classrobotics__layer_1_1Motor_a413c8fc516746491d78d3dd6ee6ef4dd}\label{classrobotics__layer_1_1Motor_a413c8fc516746491d78d3dd6ee6ef4dd} 
+\index{robotics\_layer::Motor@{robotics\_layer::Motor}!setVelocityPIDparam@{setVelocityPIDparam}}
+\index{setVelocityPIDparam@{setVelocityPIDparam}!robotics\_layer::Motor@{robotics\_layer::Motor}}
+\doxysubsubsection{\texorpdfstring{setVelocityPIDparam()}{setVelocityPIDparam()}}
+{\footnotesize\ttfamily void robotics\+\_\+layer\+::\+Motor\+::set\+Velocity\+PIDparam (\begin{DoxyParamCaption}\item[{float}]{kp,  }\item[{float}]{ki,  }\item[{float}]{kd,  }\item[{float}]{integral\+Max }\end{DoxyParamCaption})}
+
+
+
+Set velocity controller PID parameters. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em kp} & \\
+\hline
+{\em ki} & \\
+\hline
+{\em kd} & \\
+\hline
+{\em integral\+Max} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+
+\end{DoxyReturn}
 \Hypertarget{classrobotics__layer_1_1Motor_ab4802a8158bb61a7438a3b27e8e90b89}\label{classrobotics__layer_1_1Motor_ab4802a8158bb61a7438a3b27e8e90b89} 
 \index{robotics\_layer::Motor@{robotics\_layer::Motor}!stopAndDisable@{stopAndDisable}}
 \index{stopAndDisable@{stopAndDisable}!robotics\_layer::Motor@{robotics\_layer::Motor}}
@@ -198,6 +717,23 @@ Tests the latency of the motor control system. This method calls the correspondi
 
 \begin{DoxyReturn}{Returns}
 void 
+\end{DoxyReturn}
+\Hypertarget{classrobotics__layer_1_1Motor_a3effab7f02f1d37c496a1d6e3874a4f4}\label{classrobotics__layer_1_1Motor_a3effab7f02f1d37c496a1d6e3874a4f4} 
+\index{robotics\_layer::Motor@{robotics\_layer::Motor}!zero@{zero}}
+\index{zero@{zero}!robotics\_layer::Motor@{robotics\_layer::Motor}}
+\doxysubsubsection{\texorpdfstring{zero()}{zero()}}
+{\footnotesize\ttfamily bool robotics\+\_\+layer\+::\+Motor\+::zero (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Zero out the position of the encoder. 
+
+Zero out the position of the encoder. This method calls the corresponding zero function in the MAB SDK, which is defined to return an Error\+\_\+t. It returns true if the operation was successful (i.\+e., if the result is OK), and false otherwise.
+
+\begin{DoxyReturn}{Returns}
+
+
+bool indicating if the operation was successful 
 \end{DoxyReturn}
 
 

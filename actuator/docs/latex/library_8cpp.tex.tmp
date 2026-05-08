@@ -18,6 +18,12 @@ Include dependency graph for library.\+cpp\+:
 \item 
 namespace \mbox{\hyperlink{namespacerobotics__layer}{robotics\+\_\+layer}}
 \begin{DoxyCompactList}\small\item\em The \doxylink{namespacerobotics__layer}{robotics\+\_\+layer} namespace encapsulates all classes and functions related to the motor control layer, providing a clean separation from other components of the system. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{namespacerobotics__layer_a8435375da2d4494752c82f019c655520}\label{namespacerobotics__layer_a8435375da2d4494752c82f019c655520} 
+bool {\bfseries robotics\+\_\+layer\+::clean\+Errors} ()
+\end{DoxyCompactItemize}
 
 
 \doxysubsection{Detailed Description}
